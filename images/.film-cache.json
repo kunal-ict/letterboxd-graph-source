@@ -450,6 +450,12 @@
       "runtime": 109,
       "averageRating": 3.77,
       "fetchedAt": "2026-11-26T07:20:43.835Z"
+    },
+    "https://letterboxd.com/film/jeevan-ya-bheema-con/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/2/7/4/0/1/1/1274011-jeevan-ya-bheema-con-0-600-0-900-crop.jpg?v=32e5134bbd",
+      "runtime": 119,
+      "averageRating": null,
+      "fetchedAt": "2026-11-29T06:10:35.334Z"
     }
   }
 }

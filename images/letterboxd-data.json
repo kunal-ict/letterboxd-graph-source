@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-11-28T06:49:29.541Z",
+  "generatedAt": "2026-11-29T06:10:34.980Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -18,11 +18,11 @@
     "maxCount": 3
   },
   "stats": {
-    "films": 291,
-    "daysActive": 213,
+    "films": 294,
+    "daysActive": 214,
     "streak": 21,
     "streakFilms": 34,
-    "rewatches": 23,
+    "rewatches": 24,
     "liked": 0
   },
   "monthLabels": [
@@ -11813,10 +11813,50 @@
       "date": "2026-11-28",
       "week": 99,
       "weekday": 6,
-      "count": 0,
-      "ratingAvg": null,
-      "films": [],
-      "level": 0,
+      "count": 3,
+      "ratingAvg": 3.3,
+      "films": [
+        {
+          "title": "Deadpool & Wolverine",
+          "year": "2024",
+          "rating": 3.5,
+          "rewatch": true,
+          "liked": false,
+          "url": "https://letterboxd.com/kunal_unsolved/film/deadpool-wolverine/",
+          "reviewed": true,
+          "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/deadpool-wolverine/",
+          "filmUid": "film:462870",
+          "lid": "jq8s",
+          "slug": "deadpool-wolverine"
+        },
+        {
+          "title": "Jeevan Ya Bheema Con?",
+          "year": "2026",
+          "rating": 4,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/kunal_unsolved/film/jeevan-ya-bheema-con/",
+          "reviewed": true,
+          "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/jeevan-ya-bheema-con/",
+          "filmUid": "film:1274011",
+          "lid": "RshE",
+          "slug": "jeevan-ya-bheema-con"
+        },
+        {
+          "title": "Ludo",
+          "year": "2020",
+          "rating": 2.5,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/kunal_unsolved/film/ludo-2020/",
+          "reviewed": true,
+          "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/ludo-2020/",
+          "filmUid": "film:583534",
+          "lid": "ou2o",
+          "slug": "ludo-2020"
+        }
+      ],
+      "level": 4,
       "inRange": true,
       "url": "https://letterboxd.com/kunal_unsolved/diary/films/for/2026/11/28/"
     },
@@ -17671,13 +17711,117 @@
         }
       ],
       "url": "https://letterboxd.com/kunal_unsolved/diary/films/for/2026/11/27/"
+    },
+    {
+      "date": "2026-11-28",
+      "count": 3,
+      "ratingAvg": 3.3,
+      "films": [
+        {
+          "title": "Deadpool & Wolverine",
+          "year": "2024",
+          "rating": 3.5,
+          "rewatch": true,
+          "liked": false,
+          "url": "https://letterboxd.com/kunal_unsolved/film/deadpool-wolverine/",
+          "reviewed": true,
+          "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/deadpool-wolverine/",
+          "filmUid": "film:462870",
+          "lid": "jq8s",
+          "slug": "deadpool-wolverine"
+        },
+        {
+          "title": "Jeevan Ya Bheema Con?",
+          "year": "2026",
+          "rating": 4,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/kunal_unsolved/film/jeevan-ya-bheema-con/",
+          "reviewed": true,
+          "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/jeevan-ya-bheema-con/",
+          "filmUid": "film:1274011",
+          "lid": "RshE",
+          "slug": "jeevan-ya-bheema-con"
+        },
+        {
+          "title": "Ludo",
+          "year": "2020",
+          "rating": 2.5,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/kunal_unsolved/film/ludo-2020/",
+          "reviewed": true,
+          "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/ludo-2020/",
+          "filmUid": "film:583534",
+          "lid": "ou2o",
+          "slug": "ludo-2020"
+        }
+      ],
+      "url": "https://letterboxd.com/kunal_unsolved/diary/films/for/2026/11/28/"
     }
   ],
   "onThisDay": {
-    "date": "2026-11-28",
-    "films": []
+    "date": "2026-11-29",
+    "films": [
+      {
+        "date": "2025-11-29",
+        "title": "Phone Booth",
+        "year": "2002",
+        "rating": 4,
+        "rewatch": false,
+        "liked": false,
+        "url": "https://letterboxd.com/kunal_unsolved/film/phone-booth/",
+        "reviewed": true,
+        "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/phone-booth/",
+        "filmUid": "film:50776",
+        "lid": "285G",
+        "slug": "phone-booth"
+      }
+    ]
   },
   "recent": [
+    {
+      "date": "2026-11-28",
+      "title": "Deadpool & Wolverine",
+      "year": "2024",
+      "rating": 3.5,
+      "rewatch": true,
+      "liked": false,
+      "url": "https://letterboxd.com/kunal_unsolved/film/deadpool-wolverine/",
+      "reviewed": true,
+      "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/deadpool-wolverine/",
+      "filmUid": "film:462870",
+      "lid": "jq8s",
+      "slug": "deadpool-wolverine"
+    },
+    {
+      "date": "2026-11-28",
+      "title": "Jeevan Ya Bheema Con?",
+      "year": "2026",
+      "rating": 4,
+      "rewatch": false,
+      "liked": false,
+      "url": "https://letterboxd.com/kunal_unsolved/film/jeevan-ya-bheema-con/",
+      "reviewed": true,
+      "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/jeevan-ya-bheema-con/",
+      "filmUid": "film:1274011",
+      "lid": "RshE",
+      "slug": "jeevan-ya-bheema-con"
+    },
+    {
+      "date": "2026-11-28",
+      "title": "Ludo",
+      "year": "2020",
+      "rating": 2.5,
+      "rewatch": false,
+      "liked": false,
+      "url": "https://letterboxd.com/kunal_unsolved/film/ludo-2020/",
+      "reviewed": true,
+      "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/ludo-2020/",
+      "filmUid": "film:583534",
+      "lid": "ou2o",
+      "slug": "ludo-2020"
+    },
     {
       "date": "2026-11-27",
       "title": "Mimi",
@@ -17859,51 +18003,51 @@
       "filmUid": "film:1104316",
       "lid": "KkPu",
       "slug": "pooja-meri-jaan"
-    },
-    {
-      "date": "2026-11-13",
-      "title": "Vibe",
-      "year": "2026",
-      "rating": 3,
-      "rewatch": false,
-      "liked": false,
-      "url": "https://letterboxd.com/kunal_unsolved/film/vibe-2026/",
-      "reviewed": true,
-      "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/vibe-2026/",
-      "filmUid": "film:1518005",
-      "lid": "11H1w",
-      "slug": "vibe-2026"
-    },
-    {
-      "date": "2026-11-12",
-      "title": "Gajab Raat",
-      "year": "2026",
-      "rating": 2,
-      "rewatch": false,
-      "liked": false,
-      "url": "https://letterboxd.com/kunal_unsolved/film/gajab-raat/",
-      "reviewed": true,
-      "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/gajab-raat/",
-      "filmUid": "film:1330872",
-      "lid": "TQcM",
-      "slug": "gajab-raat"
-    },
-    {
-      "date": "2026-11-04",
-      "title": "Mirzapur: The Movie",
-      "year": "2026",
-      "rating": 3.5,
-      "rewatch": false,
-      "liked": false,
-      "url": "https://letterboxd.com/kunal_unsolved/film/mirzapur-the-movie/",
-      "reviewed": true,
-      "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/mirzapur-the-movie/",
-      "filmUid": "film:1263884",
-      "lid": "R1Wg",
-      "slug": "mirzapur-the-movie"
     }
   ],
   "diary": [
+    {
+      "date": "2026-11-28",
+      "title": "Deadpool & Wolverine",
+      "year": "2024",
+      "rating": 3.5,
+      "rewatch": true,
+      "liked": false,
+      "url": "https://letterboxd.com/kunal_unsolved/film/deadpool-wolverine/",
+      "reviewed": true,
+      "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/deadpool-wolverine/",
+      "filmUid": "film:462870",
+      "lid": "jq8s",
+      "slug": "deadpool-wolverine"
+    },
+    {
+      "date": "2026-11-28",
+      "title": "Jeevan Ya Bheema Con?",
+      "year": "2026",
+      "rating": 4,
+      "rewatch": false,
+      "liked": false,
+      "url": "https://letterboxd.com/kunal_unsolved/film/jeevan-ya-bheema-con/",
+      "reviewed": true,
+      "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/jeevan-ya-bheema-con/",
+      "filmUid": "film:1274011",
+      "lid": "RshE",
+      "slug": "jeevan-ya-bheema-con"
+    },
+    {
+      "date": "2026-11-28",
+      "title": "Ludo",
+      "year": "2020",
+      "rating": 2.5,
+      "rewatch": false,
+      "liked": false,
+      "url": "https://letterboxd.com/kunal_unsolved/film/ludo-2020/",
+      "reviewed": true,
+      "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/ludo-2020/",
+      "filmUid": "film:583534",
+      "lid": "ou2o",
+      "slug": "ludo-2020"
+    },
     {
       "date": "2026-11-27",
       "title": "Mimi",
@@ -22467,33 +22611,33 @@
     "2026": {
       "scope": "year",
       "films": null,
-      "entries": 269,
-      "distinctFilms": 259,
+      "entries": 272,
+      "distinctFilms": 262,
       "firstEntry": "2026-01-03",
-      "lastEntry": "2026-11-27",
-      "spanDays": 329,
-      "daysActive": 193,
-      "multiFilmDays": 63,
-      "rewatches": 22,
+      "lastEntry": "2026-11-28",
+      "spanDays": 330,
+      "daysActive": 194,
+      "multiFilmDays": 64,
+      "rewatches": 23,
       "liked": 0,
-      "rated": 268,
+      "rated": 271,
       "releaseBreakdown": {
-        "sameYear": 61,
-        "older": 208,
+        "sameYear": 62,
+        "older": 210,
         "other": 0
       },
       "watchBreakdown": {
-        "firstWatches": 247,
-        "rewatches": 22
+        "firstWatches": 249,
+        "rewatches": 23
       },
       "reviewBreakdown": {
-        "reviewed": 217,
+        "reviewed": 220,
         "notReviewed": 52
       },
       "averageRating": 3.1,
       "perDay": 0.82,
-      "perWeek": 5.7,
-      "perMonth": 24.9,
+      "perWeek": 5.8,
+      "perMonth": 25.1,
       "streak": {
         "length": 21,
         "startDate": "2026-01-20",
@@ -22512,8 +22656,8 @@
       "perYear": [
         {
           "year": 2026,
-          "films": 269,
-          "days": 193
+          "films": 272,
+          "days": 194
         }
       ],
       "perWeekday": [
@@ -22523,7 +22667,7 @@
         33,
         46,
         41,
-        42
+        45
       ],
       "perMonthOfYear": [
         33,
@@ -22536,7 +22680,7 @@
         16,
         28,
         24,
-        18,
+        21,
         0
       ],
       "monthSeries": [
@@ -22582,7 +22726,7 @@
         },
         {
           "month": "2026-11",
-          "count": 18
+          "count": 21
         }
       ],
       "weekSeries": [
@@ -22872,7 +23016,7 @@
           "week": 48,
           "start": "2026-11-23",
           "end": "2026-11-29",
-          "count": 6
+          "count": 9
         },
         {
           "week": 49,
@@ -22924,7 +23068,7 @@
         },
         {
           "rating": 2.5,
-          "count": 31
+          "count": 32
         },
         {
           "rating": 3,
@@ -22932,11 +23076,11 @@
         },
         {
           "rating": 3.5,
-          "count": 42
+          "count": 43
         },
         {
           "rating": 4,
-          "count": 56
+          "count": 57
         },
         {
           "rating": 4.5,
@@ -22975,7 +23119,7 @@
         {
           "decade": 2020,
           "label": "2020s",
-          "count": 169,
+          "count": 172,
           "averageRating": 3
         }
       ],
@@ -23168,52 +23312,52 @@
           "slug": "the-family-plan-2"
         },
         {
-          "n": 269,
+          "n": 272,
           "kind": "latest",
-          "date": "2026-11-27",
-          "title": "Mimi",
-          "year": "2021",
-          "rating": 1.5,
-          "url": "https://letterboxd.com/kunal_unsolved/film/mimi-2021/",
+          "date": "2026-11-28",
+          "title": "Ludo",
+          "year": "2020",
+          "rating": 2.5,
+          "url": "https://letterboxd.com/kunal_unsolved/film/ludo-2020/",
           "reviewed": true,
-          "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/mimi-2021/",
-          "filmUid": "film:579146",
-          "lid": "oiCE",
-          "slug": "mimi-2021"
+          "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/ludo-2020/",
+          "filmUid": "film:583534",
+          "lid": "ou2o",
+          "slug": "ludo-2020"
         }
       ]
     }
   },
   "allTime": {
     "scope": "all",
-    "films": 401,
-    "entries": 291,
-    "distinctFilms": 279,
+    "films": 404,
+    "entries": 294,
+    "distinctFilms": 282,
     "firstEntry": "2025-11-07",
-    "lastEntry": "2026-11-27",
-    "spanDays": 386,
-    "daysActive": 213,
-    "multiFilmDays": 65,
-    "rewatches": 23,
+    "lastEntry": "2026-11-28",
+    "spanDays": 387,
+    "daysActive": 214,
+    "multiFilmDays": 66,
+    "rewatches": 24,
     "liked": 0,
-    "rated": 290,
+    "rated": 293,
     "releaseBreakdown": {
-      "sameYear": 65,
-      "older": 226,
+      "sameYear": 66,
+      "older": 228,
       "other": 0
     },
     "watchBreakdown": {
-      "firstWatches": 268,
-      "rewatches": 23
+      "firstWatches": 270,
+      "rewatches": 24
     },
     "reviewBreakdown": {
-      "reviewed": 229,
+      "reviewed": 232,
       "notReviewed": 62
     },
     "averageRating": 3.2,
-    "perDay": 0.75,
+    "perDay": 0.76,
     "perWeek": 5.3,
-    "perMonth": 22.9,
+    "perMonth": 23.1,
     "streak": {
       "length": 21,
       "startDate": "2026-01-20",
@@ -23237,8 +23381,8 @@
       },
       {
         "year": 2026,
-        "films": 269,
-        "days": 193
+        "films": 272,
+        "days": 194
       }
     ],
     "perWeekday": [
@@ -23248,7 +23392,7 @@
       36,
       49,
       45,
-      46
+      49
     ],
     "perMonthOfYear": [
       33,
@@ -23261,7 +23405,7 @@
       16,
       28,
       24,
-      24,
+      27,
       16
     ],
     "monthSeries": [
@@ -23315,7 +23459,7 @@
       },
       {
         "month": "2026-11",
-        "count": 18
+        "count": 21
       }
     ],
     "weekSeries": [],
@@ -23338,7 +23482,7 @@
       },
       {
         "rating": 2.5,
-        "count": 33
+        "count": 34
       },
       {
         "rating": 3,
@@ -23346,11 +23490,11 @@
       },
       {
         "rating": 3.5,
-        "count": 45
+        "count": 46
       },
       {
         "rating": 4,
-        "count": 65
+        "count": 66
       },
       {
         "rating": 4.5,
@@ -23389,7 +23533,7 @@
       {
         "decade": 2020,
         "label": "2020s",
-        "count": 183,
+        "count": 186,
         "averageRating": 3
       }
     ],
@@ -23602,18 +23746,18 @@
         "slug": "thunderbolts"
       },
       {
-        "n": 291,
+        "n": 294,
         "kind": "latest",
-        "date": "2026-11-27",
-        "title": "Mimi",
-        "year": "2021",
-        "rating": 1.5,
-        "url": "https://letterboxd.com/kunal_unsolved/film/mimi-2021/",
+        "date": "2026-11-28",
+        "title": "Ludo",
+        "year": "2020",
+        "rating": 2.5,
+        "url": "https://letterboxd.com/kunal_unsolved/film/ludo-2020/",
         "reviewed": true,
-        "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/mimi-2021/",
-        "filmUid": "film:579146",
-        "lid": "oiCE",
-        "slug": "mimi-2021"
+        "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/ludo-2020/",
+        "filmUid": "film:583534",
+        "lid": "ou2o",
+        "slug": "ludo-2020"
       }
     ]
   }
