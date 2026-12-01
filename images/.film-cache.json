@@ -16,8 +16,8 @@
     "https://letterboxd.com/film/spider-man-brand-new-day/": {
       "poster": "https://a.ltrbxd.com/resized/film-poster/8/7/2/8/7/1/872871-spider-man-brand-new-day-0-600-0-900-crop.jpg?v=ebe6beb4fc",
       "runtime": 145,
-      "averageRating": 4.03,
-      "fetchedAt": "2026-11-01T04:56:05.957Z"
+      "averageRating": 4.02,
+      "fetchedAt": "2026-12-01T14:53:40.695Z"
     },
     "https://letterboxd.com/film/roommates-2026/": {
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/3/8/7/2/3/7/1387237-roommates-2026-0-600-0-900-crop.jpg?v=f91e0d4396",
@@ -462,6 +462,12 @@
       "runtime": 144,
       "averageRating": 3.63,
       "fetchedAt": "2026-11-30T06:51:36.863Z"
+    },
+    "https://letterboxd.com/film/vadh-2022/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/9/4/4/3/9/5/944395-vadh-0-600-0-900-crop.jpg?v=79182810e7",
+      "runtime": 110,
+      "averageRating": 3.21,
+      "fetchedAt": "2026-12-01T14:53:41.310Z"
     }
   }
 }

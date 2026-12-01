@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-11-30T06:51:36.323Z",
+  "generatedAt": "2026-12-01T14:53:40.594Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -18,11 +18,11 @@
     "maxCount": 3
   },
   "stats": {
-    "films": 295,
-    "daysActive": 215,
+    "films": 297,
+    "daysActive": 217,
     "streak": 21,
     "streakFilms": 34,
-    "rewatches": 24,
+    "rewatches": 25,
     "liked": 0
   },
   "monthLabels": [
@@ -11889,10 +11889,24 @@
       "date": "2026-11-30",
       "week": 100,
       "weekday": 1,
-      "count": 0,
-      "ratingAvg": null,
-      "films": [],
-      "level": 0,
+      "count": 1,
+      "ratingAvg": 3,
+      "films": [
+        {
+          "title": "Sikandar Ka Muqaddar",
+          "year": "2024",
+          "rating": 3,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/kunal_unsolved/film/sikandar-ka-muqaddar/",
+          "reviewed": true,
+          "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/sikandar-ka-muqaddar/",
+          "filmUid": "film:1136762",
+          "lid": "LHeI",
+          "slug": "sikandar-ka-muqaddar"
+        }
+      ],
+      "level": 2,
       "inRange": true,
       "url": "https://letterboxd.com/kunal_unsolved/diary/films/for/2026/11/30/"
     },
@@ -11900,10 +11914,24 @@
       "date": "2026-12-01",
       "week": 100,
       "weekday": 2,
-      "count": 0,
-      "ratingAvg": null,
-      "films": [],
-      "level": 0,
+      "count": 1,
+      "ratingAvg": 3,
+      "films": [
+        {
+          "title": "Vadh",
+          "year": "2022",
+          "rating": 3,
+          "rewatch": true,
+          "liked": false,
+          "url": "https://letterboxd.com/kunal_unsolved/film/vadh-2022/1/",
+          "reviewed": false,
+          "reviewUrl": null,
+          "filmUid": "film:944395",
+          "lid": "DCNM",
+          "slug": "vadh-2022"
+        }
+      ],
+      "level": 2,
       "inRange": true,
       "url": "https://letterboxd.com/kunal_unsolved/diary/films/for/2026/12/01/"
     },
@@ -17793,13 +17821,98 @@
         }
       ],
       "url": "https://letterboxd.com/kunal_unsolved/diary/films/for/2026/11/29/"
+    },
+    {
+      "date": "2026-11-30",
+      "count": 1,
+      "ratingAvg": 3,
+      "films": [
+        {
+          "title": "Sikandar Ka Muqaddar",
+          "year": "2024",
+          "rating": 3,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/kunal_unsolved/film/sikandar-ka-muqaddar/",
+          "reviewed": true,
+          "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/sikandar-ka-muqaddar/",
+          "filmUid": "film:1136762",
+          "lid": "LHeI",
+          "slug": "sikandar-ka-muqaddar"
+        }
+      ],
+      "url": "https://letterboxd.com/kunal_unsolved/diary/films/for/2026/11/30/"
+    },
+    {
+      "date": "2026-12-01",
+      "count": 1,
+      "ratingAvg": 3,
+      "films": [
+        {
+          "title": "Vadh",
+          "year": "2022",
+          "rating": 3,
+          "rewatch": true,
+          "liked": false,
+          "url": "https://letterboxd.com/kunal_unsolved/film/vadh-2022/1/",
+          "reviewed": false,
+          "reviewUrl": null,
+          "filmUid": "film:944395",
+          "lid": "DCNM",
+          "slug": "vadh-2022"
+        }
+      ],
+      "url": "https://letterboxd.com/kunal_unsolved/diary/films/for/2026/12/01/"
     }
   ],
   "onThisDay": {
-    "date": "2026-11-30",
-    "films": []
+    "date": "2026-12-01",
+    "films": [
+      {
+        "date": "2026-12-01",
+        "title": "Vadh",
+        "year": "2022",
+        "rating": 3,
+        "rewatch": true,
+        "liked": false,
+        "url": "https://letterboxd.com/kunal_unsolved/film/vadh-2022/1/",
+        "reviewed": false,
+        "reviewUrl": null,
+        "filmUid": "film:944395",
+        "lid": "DCNM",
+        "slug": "vadh-2022"
+      }
+    ]
   },
   "recent": [
+    {
+      "date": "2026-12-01",
+      "title": "Vadh",
+      "year": "2022",
+      "rating": 3,
+      "rewatch": true,
+      "liked": false,
+      "url": "https://letterboxd.com/kunal_unsolved/film/vadh-2022/1/",
+      "reviewed": false,
+      "reviewUrl": null,
+      "filmUid": "film:944395",
+      "lid": "DCNM",
+      "slug": "vadh-2022"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "Sikandar Ka Muqaddar",
+      "year": "2024",
+      "rating": 3,
+      "rewatch": false,
+      "liked": false,
+      "url": "https://letterboxd.com/kunal_unsolved/film/sikandar-ka-muqaddar/",
+      "reviewed": true,
+      "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/sikandar-ka-muqaddar/",
+      "filmUid": "film:1136762",
+      "lid": "LHeI",
+      "slug": "sikandar-ka-muqaddar"
+    },
     {
       "date": "2026-11-29",
       "title": "Special 26",
@@ -17995,37 +18108,37 @@
       "filmUid": "film:27723",
       "lid": "1a7s",
       "slug": "x-men"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "Army of Thieves",
-      "year": "2021",
-      "rating": 2,
-      "rewatch": false,
-      "liked": false,
-      "url": "https://letterboxd.com/kunal_unsolved/film/army-of-thieves/",
-      "reviewed": true,
-      "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/army-of-thieves/",
-      "filmUid": "film:714279",
-      "lid": "tYai",
-      "slug": "army-of-thieves"
-    },
-    {
-      "date": "2026-11-15",
-      "title": "Aasha",
-      "year": "2026",
-      "rating": 1,
-      "rewatch": false,
-      "liked": false,
-      "url": "https://letterboxd.com/kunal_unsolved/film/aasha-2026/",
-      "reviewed": true,
-      "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/aasha-2026/",
-      "filmUid": "film:1389317",
-      "lid": "Wifo",
-      "slug": "aasha-2026"
     }
   ],
   "diary": [
+    {
+      "date": "2026-12-01",
+      "title": "Vadh",
+      "year": "2022",
+      "rating": 3,
+      "rewatch": true,
+      "liked": false,
+      "url": "https://letterboxd.com/kunal_unsolved/film/vadh-2022/1/",
+      "reviewed": false,
+      "reviewUrl": null,
+      "filmUid": "film:944395",
+      "lid": "DCNM",
+      "slug": "vadh-2022"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "Sikandar Ka Muqaddar",
+      "year": "2024",
+      "rating": 3,
+      "rewatch": false,
+      "liked": false,
+      "url": "https://letterboxd.com/kunal_unsolved/film/sikandar-ka-muqaddar/",
+      "reviewed": true,
+      "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/sikandar-ka-muqaddar/",
+      "filmUid": "film:1136762",
+      "lid": "LHeI",
+      "slug": "sikandar-ka-muqaddar"
+    },
     {
       "date": "2026-11-29",
       "title": "Special 26",
@@ -22645,31 +22758,31 @@
     "2026": {
       "scope": "year",
       "films": null,
-      "entries": 273,
-      "distinctFilms": 263,
+      "entries": 275,
+      "distinctFilms": 265,
       "firstEntry": "2026-01-03",
-      "lastEntry": "2026-11-29",
-      "spanDays": 331,
-      "daysActive": 195,
+      "lastEntry": "2026-12-01",
+      "spanDays": 333,
+      "daysActive": 197,
       "multiFilmDays": 64,
-      "rewatches": 23,
+      "rewatches": 24,
       "liked": 0,
-      "rated": 272,
+      "rated": 274,
       "releaseBreakdown": {
         "sameYear": 62,
-        "older": 211,
+        "older": 213,
         "other": 0
       },
       "watchBreakdown": {
-        "firstWatches": 250,
-        "rewatches": 23
+        "firstWatches": 251,
+        "rewatches": 24
       },
       "reviewBreakdown": {
-        "reviewed": 221,
-        "notReviewed": 52
+        "reviewed": 222,
+        "notReviewed": 53
       },
       "averageRating": 3.1,
-      "perDay": 0.82,
+      "perDay": 0.83,
       "perWeek": 5.8,
       "perMonth": 25.1,
       "streak": {
@@ -22690,14 +22803,14 @@
       "perYear": [
         {
           "year": 2026,
-          "films": 273,
-          "days": 195
+          "films": 275,
+          "days": 197
         }
       ],
       "perWeekday": [
         44,
-        32,
-        32,
+        33,
+        33,
         33,
         46,
         41,
@@ -22714,8 +22827,8 @@
         16,
         28,
         24,
-        22,
-        0
+        23,
+        1
       ],
       "monthSeries": [
         {
@@ -22760,7 +22873,11 @@
         },
         {
           "month": "2026-11",
-          "count": 22
+          "count": 23
+        },
+        {
+          "month": "2026-12",
+          "count": 1
         }
       ],
       "weekSeries": [
@@ -23056,7 +23173,7 @@
           "week": 49,
           "start": "2026-11-30",
           "end": "2026-12-06",
-          "count": 0
+          "count": 2
         },
         {
           "week": 50,
@@ -23106,7 +23223,7 @@
         },
         {
           "rating": 3,
-          "count": 49
+          "count": 51
         },
         {
           "rating": 3.5,
@@ -23153,7 +23270,7 @@
         {
           "decade": 2020,
           "label": "2020s",
-          "count": 172,
+          "count": 174,
           "averageRating": 3
         }
       ],
@@ -23346,52 +23463,52 @@
           "slug": "the-family-plan-2"
         },
         {
-          "n": 273,
+          "n": 275,
           "kind": "latest",
-          "date": "2026-11-29",
-          "title": "Special 26",
-          "year": "2013",
-          "rating": 4,
-          "url": "https://letterboxd.com/kunal_unsolved/film/special-26/",
-          "reviewed": true,
-          "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/special-26/",
-          "filmUid": "film:122722",
-          "lid": "59fS",
-          "slug": "special-26"
+          "date": "2026-12-01",
+          "title": "Vadh",
+          "year": "2022",
+          "rating": 3,
+          "url": "https://letterboxd.com/kunal_unsolved/film/vadh-2022/1/",
+          "reviewed": false,
+          "reviewUrl": null,
+          "filmUid": "film:944395",
+          "lid": "DCNM",
+          "slug": "vadh-2022"
         }
       ]
     }
   },
   "allTime": {
     "scope": "all",
-    "films": 405,
-    "entries": 295,
-    "distinctFilms": 283,
+    "films": 406,
+    "entries": 297,
+    "distinctFilms": 285,
     "firstEntry": "2025-11-07",
-    "lastEntry": "2026-11-29",
-    "spanDays": 388,
-    "daysActive": 215,
+    "lastEntry": "2026-12-01",
+    "spanDays": 390,
+    "daysActive": 217,
     "multiFilmDays": 66,
-    "rewatches": 24,
+    "rewatches": 25,
     "liked": 0,
-    "rated": 294,
+    "rated": 296,
     "releaseBreakdown": {
       "sameYear": 66,
-      "older": 229,
+      "older": 231,
       "other": 0
     },
     "watchBreakdown": {
-      "firstWatches": 271,
-      "rewatches": 24
+      "firstWatches": 272,
+      "rewatches": 25
     },
     "reviewBreakdown": {
-      "reviewed": 233,
-      "notReviewed": 62
+      "reviewed": 234,
+      "notReviewed": 63
     },
     "averageRating": 3.2,
     "perDay": 0.76,
     "perWeek": 5.3,
-    "perMonth": 23.1,
+    "perMonth": 23.2,
     "streak": {
       "length": 21,
       "startDate": "2026-01-20",
@@ -23415,14 +23532,14 @@
       },
       {
         "year": 2026,
-        "films": 273,
-        "days": 195
+        "films": 275,
+        "days": 197
       }
     ],
     "perWeekday": [
       48,
-      36,
-      32,
+      37,
+      33,
       36,
       49,
       45,
@@ -23439,8 +23556,8 @@
       16,
       28,
       24,
-      28,
-      16
+      29,
+      17
     ],
     "monthSeries": [
       {
@@ -23493,7 +23610,11 @@
       },
       {
         "month": "2026-11",
-        "count": 22
+        "count": 23
+      },
+      {
+        "month": "2026-12",
+        "count": 1
       }
     ],
     "weekSeries": [],
@@ -23520,7 +23641,7 @@
       },
       {
         "rating": 3,
-        "count": 54
+        "count": 56
       },
       {
         "rating": 3.5,
@@ -23567,7 +23688,7 @@
       {
         "decade": 2020,
         "label": "2020s",
-        "count": 186,
+        "count": 188,
         "averageRating": 3
       }
     ],
@@ -23780,18 +23901,18 @@
         "slug": "thunderbolts"
       },
       {
-        "n": 295,
+        "n": 297,
         "kind": "latest",
-        "date": "2026-11-29",
-        "title": "Special 26",
-        "year": "2013",
-        "rating": 4,
-        "url": "https://letterboxd.com/kunal_unsolved/film/special-26/",
-        "reviewed": true,
-        "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/special-26/",
-        "filmUid": "film:122722",
-        "lid": "59fS",
-        "slug": "special-26"
+        "date": "2026-12-01",
+        "title": "Vadh",
+        "year": "2022",
+        "rating": 3,
+        "url": "https://letterboxd.com/kunal_unsolved/film/vadh-2022/1/",
+        "reviewed": false,
+        "reviewUrl": null,
+        "filmUid": "film:944395",
+        "lid": "DCNM",
+        "slug": "vadh-2022"
       }
     ]
   }
