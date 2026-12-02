@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-12-01T14:53:40.594Z",
+  "generatedAt": "2026-12-02T20:38:02.294Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -17866,23 +17866,8 @@
     }
   ],
   "onThisDay": {
-    "date": "2026-12-01",
-    "films": [
-      {
-        "date": "2026-12-01",
-        "title": "Vadh",
-        "year": "2022",
-        "rating": 3,
-        "rewatch": true,
-        "liked": false,
-        "url": "https://letterboxd.com/kunal_unsolved/film/vadh-2022/1/",
-        "reviewed": false,
-        "reviewUrl": null,
-        "filmUid": "film:944395",
-        "lid": "DCNM",
-        "slug": "vadh-2022"
-      }
-    ]
+    "date": "2026-12-02",
+    "films": []
   },
   "recent": [
     {
