@@ -468,6 +468,12 @@
       "runtime": 110,
       "averageRating": 3.21,
       "fetchedAt": "2026-12-01T14:53:41.310Z"
+    },
+    "https://letterboxd.com/film/the-man-with-the-bag/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/2/5/2/2/2/1025222-the-man-with-the-bag-0-600-0-900-crop.jpg?v=ef676f18be",
+      "runtime": 111,
+      "averageRating": 2.61,
+      "fetchedAt": "2026-12-04T00:13:28.188Z"
     }
   }
 }
