@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-12-04T00:13:26.739Z",
+  "generatedAt": "2026-12-05T06:36:08.678Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -18,8 +18,8 @@
     "maxCount": 3
   },
   "stats": {
-    "films": 298,
-    "daysActive": 218,
+    "films": 299,
+    "daysActive": 219,
     "streak": 21,
     "streakFilms": 34,
     "rewatches": 25,
@@ -11975,10 +11975,24 @@
       "date": "2026-12-04",
       "week": 100,
       "weekday": 5,
-      "count": 0,
-      "ratingAvg": null,
-      "films": [],
-      "level": 0,
+      "count": 1,
+      "ratingAvg": 0.5,
+      "films": [
+        {
+          "title": "Good Newwz",
+          "year": "2019",
+          "rating": 0.5,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/kunal_unsolved/film/good-newwz/",
+          "reviewed": true,
+          "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/good-newwz/",
+          "filmUid": "film:569359",
+          "lid": "nTa6",
+          "slug": "good-newwz"
+        }
+      ],
+      "level": 2,
       "inRange": true,
       "url": "https://letterboxd.com/kunal_unsolved/diary/films/for/2026/12/04/"
     },
@@ -17898,28 +17912,48 @@
         }
       ],
       "url": "https://letterboxd.com/kunal_unsolved/diary/films/for/2026/12/03/"
+    },
+    {
+      "date": "2026-12-04",
+      "count": 1,
+      "ratingAvg": 0.5,
+      "films": [
+        {
+          "title": "Good Newwz",
+          "year": "2019",
+          "rating": 0.5,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/kunal_unsolved/film/good-newwz/",
+          "reviewed": true,
+          "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/good-newwz/",
+          "filmUid": "film:569359",
+          "lid": "nTa6",
+          "slug": "good-newwz"
+        }
+      ],
+      "url": "https://letterboxd.com/kunal_unsolved/diary/films/for/2026/12/04/"
     }
   ],
   "onThisDay": {
-    "date": "2026-12-04",
-    "films": [
-      {
-        "date": "2025-12-04",
-        "title": "Raat Akeli Hai",
-        "year": "2020",
-        "rating": 3,
-        "rewatch": false,
-        "liked": false,
-        "url": "https://letterboxd.com/kunal_unsolved/film/raat-akeli-hai/",
-        "reviewed": true,
-        "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/raat-akeli-hai/",
-        "filmUid": "film:517354",
-        "lid": "lHSc",
-        "slug": "raat-akeli-hai"
-      }
-    ]
+    "date": "2026-12-05",
+    "films": []
   },
   "recent": [
+    {
+      "date": "2026-12-04",
+      "title": "Good Newwz",
+      "year": "2019",
+      "rating": 0.5,
+      "rewatch": false,
+      "liked": false,
+      "url": "https://letterboxd.com/kunal_unsolved/film/good-newwz/",
+      "reviewed": true,
+      "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/good-newwz/",
+      "filmUid": "film:569359",
+      "lid": "nTa6",
+      "slug": "good-newwz"
+    },
     {
       "date": "2026-12-03",
       "title": "The Man with the Bag",
@@ -18129,23 +18163,23 @@
       "filmUid": "film:1030068",
       "lid": "HdG0",
       "slug": "tere-ishk-mein"
-    },
-    {
-      "date": "2026-11-19",
-      "title": "The Fantastic 4: First Steps",
-      "year": "2025",
-      "rating": 4,
-      "rewatch": false,
-      "liked": false,
-      "url": "https://letterboxd.com/kunal_unsolved/film/the-fantastic-4-first-steps/",
-      "reviewed": false,
-      "reviewUrl": null,
-      "filmUid": "film:543967",
-      "lid": "mP6C",
-      "slug": "the-fantastic-4-first-steps"
     }
   ],
   "diary": [
+    {
+      "date": "2026-12-04",
+      "title": "Good Newwz",
+      "year": "2019",
+      "rating": 0.5,
+      "rewatch": false,
+      "liked": false,
+      "url": "https://letterboxd.com/kunal_unsolved/film/good-newwz/",
+      "reviewed": true,
+      "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/good-newwz/",
+      "filmUid": "film:569359",
+      "lid": "nTa6",
+      "slug": "good-newwz"
+    },
     {
       "date": "2026-12-03",
       "title": "The Man with the Bag",
@@ -22807,27 +22841,27 @@
     "2026": {
       "scope": "year",
       "films": null,
-      "entries": 276,
-      "distinctFilms": 266,
+      "entries": 277,
+      "distinctFilms": 267,
       "firstEntry": "2026-01-03",
-      "lastEntry": "2026-12-03",
-      "spanDays": 335,
-      "daysActive": 198,
+      "lastEntry": "2026-12-04",
+      "spanDays": 336,
+      "daysActive": 199,
       "multiFilmDays": 64,
       "rewatches": 24,
       "liked": 0,
-      "rated": 275,
+      "rated": 276,
       "releaseBreakdown": {
         "sameYear": 63,
-        "older": 213,
+        "older": 214,
         "other": 0
       },
       "watchBreakdown": {
-        "firstWatches": 252,
+        "firstWatches": 253,
         "rewatches": 24
       },
       "reviewBreakdown": {
-        "reviewed": 223,
+        "reviewed": 224,
         "notReviewed": 53
       },
       "averageRating": 3.1,
@@ -22852,8 +22886,8 @@
       "perYear": [
         {
           "year": 2026,
-          "films": 276,
-          "days": 198
+          "films": 277,
+          "days": 199
         }
       ],
       "perWeekday": [
@@ -22862,7 +22896,7 @@
         33,
         33,
         47,
-        41,
+        42,
         45
       ],
       "perMonthOfYear": [
@@ -22877,7 +22911,7 @@
         28,
         24,
         23,
-        2
+        3
       ],
       "monthSeries": [
         {
@@ -22926,7 +22960,7 @@
         },
         {
           "month": "2026-12",
-          "count": 2
+          "count": 3
         }
       ],
       "weekSeries": [
@@ -23222,7 +23256,7 @@
           "week": 49,
           "start": "2026-11-30",
           "end": "2026-12-06",
-          "count": 3
+          "count": 4
         },
         {
           "week": 50,
@@ -23252,7 +23286,7 @@
       "ratings": [
         {
           "rating": 0.5,
-          "count": 5
+          "count": 6
         },
         {
           "rating": 1,
@@ -23313,7 +23347,7 @@
         {
           "decade": 2010,
           "label": "2010s",
-          "count": 71,
+          "count": 72,
           "averageRating": 3
         },
         {
@@ -23512,52 +23546,52 @@
           "slug": "the-family-plan-2"
         },
         {
-          "n": 276,
+          "n": 277,
           "kind": "latest",
-          "date": "2026-12-03",
-          "title": "The Man with the Bag",
-          "year": "2026",
-          "rating": 1,
-          "url": "https://letterboxd.com/kunal_unsolved/film/the-man-with-the-bag/",
+          "date": "2026-12-04",
+          "title": "Good Newwz",
+          "year": "2019",
+          "rating": 0.5,
+          "url": "https://letterboxd.com/kunal_unsolved/film/good-newwz/",
           "reviewed": true,
-          "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/the-man-with-the-bag/",
-          "filmUid": "film:1025222",
-          "lid": "H14o",
-          "slug": "the-man-with-the-bag"
+          "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/good-newwz/",
+          "filmUid": "film:569359",
+          "lid": "nTa6",
+          "slug": "good-newwz"
         }
       ]
     }
   },
   "allTime": {
     "scope": "all",
-    "films": 407,
-    "entries": 298,
-    "distinctFilms": 286,
+    "films": 408,
+    "entries": 299,
+    "distinctFilms": 287,
     "firstEntry": "2025-11-07",
-    "lastEntry": "2026-12-03",
-    "spanDays": 392,
-    "daysActive": 218,
+    "lastEntry": "2026-12-04",
+    "spanDays": 393,
+    "daysActive": 219,
     "multiFilmDays": 66,
     "rewatches": 25,
     "liked": 0,
-    "rated": 297,
+    "rated": 298,
     "releaseBreakdown": {
       "sameYear": 67,
-      "older": 231,
+      "older": 232,
       "other": 0
     },
     "watchBreakdown": {
-      "firstWatches": 273,
+      "firstWatches": 274,
       "rewatches": 25
     },
     "reviewBreakdown": {
-      "reviewed": 235,
+      "reviewed": 236,
       "notReviewed": 63
     },
     "averageRating": 3.1,
     "perDay": 0.76,
     "perWeek": 5.3,
-    "perMonth": 23.1,
+    "perMonth": 23.2,
     "streak": {
       "length": 21,
       "startDate": "2026-01-20",
@@ -23581,8 +23615,8 @@
       },
       {
         "year": 2026,
-        "films": 276,
-        "days": 198
+        "films": 277,
+        "days": 199
       }
     ],
     "perWeekday": [
@@ -23591,7 +23625,7 @@
       33,
       36,
       50,
-      45,
+      46,
       49
     ],
     "perMonthOfYear": [
@@ -23606,7 +23640,7 @@
       28,
       24,
       29,
-      18
+      19
     ],
     "monthSeries": [
       {
@@ -23663,14 +23697,14 @@
       },
       {
         "month": "2026-12",
-        "count": 2
+        "count": 3
       }
     ],
     "weekSeries": [],
     "ratings": [
       {
         "rating": 0.5,
-        "count": 5
+        "count": 6
       },
       {
         "rating": 1,
@@ -23731,8 +23765,8 @@
       {
         "decade": 2010,
         "label": "2010s",
-        "count": 76,
-        "averageRating": 3.5
+        "count": 77,
+        "averageRating": 3
       },
       {
         "decade": 2020,
@@ -23950,18 +23984,18 @@
         "slug": "thunderbolts"
       },
       {
-        "n": 298,
+        "n": 299,
         "kind": "latest",
-        "date": "2026-12-03",
-        "title": "The Man with the Bag",
-        "year": "2026",
-        "rating": 1,
-        "url": "https://letterboxd.com/kunal_unsolved/film/the-man-with-the-bag/",
+        "date": "2026-12-04",
+        "title": "Good Newwz",
+        "year": "2019",
+        "rating": 0.5,
+        "url": "https://letterboxd.com/kunal_unsolved/film/good-newwz/",
         "reviewed": true,
-        "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/the-man-with-the-bag/",
-        "filmUid": "film:1025222",
-        "lid": "H14o",
-        "slug": "the-man-with-the-bag"
+        "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/good-newwz/",
+        "filmUid": "film:569359",
+        "lid": "nTa6",
+        "slug": "good-newwz"
       }
     ]
   }
