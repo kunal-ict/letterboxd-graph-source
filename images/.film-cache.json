@@ -480,6 +480,12 @@
       "runtime": 132,
       "averageRating": 2.76,
       "fetchedAt": "2026-12-05T06:36:10.026Z"
+    },
+    "https://letterboxd.com/film/clayface/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/2/8/4/6/3/6/1284636-clayface-0-600-0-900-crop.jpg?v=eb305849d5",
+      "runtime": 109,
+      "averageRating": 3.7,
+      "fetchedAt": "2026-12-06T06:22:02.752Z"
     }
   }
 }

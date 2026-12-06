@@ -92,7 +92,7 @@
         <tspan fill="#7d8590">@kunal_unsolved</tspan>
       </a>
       <tspan dx="5" fill="#7d8590">•</tspan>
-      <tspan dx="5" fill="#e6edf3">408</tspan>
+      <tspan dx="5" fill="#e6edf3">409</tspan>
       <tspan fill="#7d8590"> Films</tspan>
       <tspan dx="5" fill="#7d8590">•</tspan>
       <tspan dx="5" fill="#e6edf3">13</tspan>
@@ -126,7 +126,7 @@
         <text x="101" y="51" font-size="8" fill="#f0f6fc" text-anchor="middle">72</text>
         <rect x="93" y="54" width="16" height="16" rx="2" fill="#26a641"/>
         <text x="101" y="84" font-size="7" fill="#e6edf3" text-anchor="middle">2010s</text>
-        <text x="127" y="27" font-size="8" fill="#f0f6fc" text-anchor="middle">175</text>
+        <text x="127" y="27" font-size="8" fill="#f0f6fc" text-anchor="middle">176</text>
         <rect x="119" y="30" width="16" height="40" rx="2" fill="#26a641"/>
         <text x="127" y="84" font-size="7" fill="#e6edf3" text-anchor="middle">2020s</text>
     </g>
@@ -134,7 +134,7 @@
 
     <!-- Movies with rating distribution tooltip -->
     <g class="movies-group" transform="translate(60, 5)">
-      <text x="0" y="15" font-size="14" font-weight="500" fill="#7d8590">277 Movies</text>
+      <text x="0" y="15" font-size="14" font-weight="500" fill="#7d8590">278 Movies</text>
       <g class="movies-tooltip" transform="translate(-30, -116)">
         <rect x="0" y="0" width="260" height="108" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
         <text x="130" y="15" font-size="11" font-weight="600" fill="#f0f6fc" text-anchor="middle">Rating Distribution (1 unrated)</text>
@@ -156,26 +156,26 @@
         <text x="142" y="32" font-size="8" fill="#f0f6fc" text-anchor="middle">51</text>
         <rect x="135" y="35" width="14" height="35" rx="2" fill="#26a641"/>
         <text x="142" y="84" font-size="7" fill="#e6edf3" text-anchor="middle">3</text>
-        <text x="166" y="37" font-size="8" fill="#f0f6fc" text-anchor="middle">43</text>
-        <rect x="159" y="40" width="14" height="30" rx="2" fill="#39d353"/>
+        <text x="166" y="38" font-size="8" fill="#f0f6fc" text-anchor="middle">43</text>
+        <rect x="159" y="41" width="14" height="29" rx="2" fill="#39d353"/>
         <text x="166" y="84" font-size="7" fill="#e6edf3" text-anchor="middle">3.5</text>
-        <text x="190" y="27" font-size="8" fill="#f0f6fc" text-anchor="middle">58</text>
+        <text x="190" y="27" font-size="8" fill="#f0f6fc" text-anchor="middle">59</text>
         <rect x="183" y="30" width="14" height="40" rx="2" fill="#39d353"/>
         <text x="190" y="84" font-size="7" fill="#e6edf3" text-anchor="middle">4</text>
-        <text x="214" y="57" font-size="8" fill="#f0f6fc" text-anchor="middle">14</text>
-        <rect x="207" y="60" width="14" height="10" rx="2" fill="#39d353"/>
+        <text x="214" y="58" font-size="8" fill="#f0f6fc" text-anchor="middle">14</text>
+        <rect x="207" y="61" width="14" height="9" rx="2" fill="#39d353"/>
         <text x="214" y="84" font-size="7" fill="#e6edf3" text-anchor="middle">4.5</text>
         <text x="238" y="55" font-size="8" fill="#f0f6fc" text-anchor="middle">18</text>
         <rect x="231" y="58" width="14" height="12" rx="2" fill="#39d353"/>
         <text x="238" y="84" font-size="7" fill="#e6edf3" text-anchor="middle">5</text>
         <line x1="12" y1="90" x2="248" y2="90" stroke="#30363d" stroke-width="1"/>
-        <text x="130" y="102" font-size="10" font-weight="500" fill="#7d8590" text-anchor="middle">Ø 3.1★ · 276 rated · ↻ 24</text>
+        <text x="130" y="102" font-size="10" font-weight="500" fill="#7d8590" text-anchor="middle">Ø 3.1★ · 277 rated · ↻ 24</text>
       </g>
     </g>
 
     <!-- Days Active with hover tooltip -->
     <g class="days-active-group" transform="translate(170, 5)">
-      <text x="0" y="15" font-size="14" font-weight="500" fill="#7d8590">199 Days Active</text>
+      <text x="0" y="15" font-size="14" font-weight="500" fill="#7d8590">200 Days Active</text>
       <g class="days-active-tooltip" transform="translate(-20, -115)">
         <rect x="0" y="0" width="200" height="105" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
         <text x="100" y="18" font-size="11" font-weight="600" fill="#f0f6fc" text-anchor="middle">Weekly Distribution</text>
@@ -198,8 +198,8 @@
         <text x="147" y="37" font-size="9" fill="#f0f6fc" text-anchor="middle">42</text>
         <rect x="140" y="40" width="14" height="40" rx="2" fill="#26a641"/>
         <text x="147" y="100" font-size="9" fill="#e6edf3" text-anchor="middle">F</text>
-        <text x="171" y="34" font-size="9" fill="#f0f6fc" text-anchor="middle">45</text>
-        <rect x="164" y="37" width="14" height="43" rx="2" fill="#26a641"/>
+        <text x="171" y="33" font-size="9" fill="#f0f6fc" text-anchor="middle">46</text>
+        <rect x="164" y="36" width="14" height="44" rx="2" fill="#26a641"/>
         <text x="171" y="100" font-size="9" fill="#e6edf3" text-anchor="middle">S</text>
       </g>
     </g>
@@ -4263,7 +4263,25 @@
         </g>
       </a>
     </g>
-    <rect class="cell" x="816" y="102" width="14" height="14" rx="2" fill="#161b22" style="animation-delay:558ms"/>
+    <g class="cell-group">
+      <a href="https://letterboxd.com/kunal_unsolved/diary/films/for/2026/12/05/">
+        <rect class="cell"
+          x="816"
+          y="102"
+          width="14"
+          height="14"
+          rx="2"
+          fill="#006d32" style="animation-delay:558ms"
+        />
+        <g class="tooltip-group" transform="translate(699, 38)">
+          <rect x="0" y="0" width="240" height="56" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+          <text font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="12" fill="#f0f6fc">
+            <tspan x="10" dy="22" font-weight="600">Sat, 5. Dec 2026: 1 movie watched</tspan>
+            <tspan x="10" dy="18">• Clayface (2026) - 4★</tspan>
+          </text>
+        </g>
+      </a>
+    </g>
     <rect class="cell" x="833" y="102" width="14" height="14" rx="2" fill="#161b22" style="animation-delay:569ms"/>
     <rect class="cell" x="850" y="102" width="14" height="14" rx="2" fill="#161b22" style="animation-delay:580ms"/>
     <rect class="cell" x="867" y="102" width="14" height="14" rx="2" fill="#161b22" style="animation-delay:591ms"/>

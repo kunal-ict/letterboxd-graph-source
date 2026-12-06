@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-12-05T06:36:08.678Z",
+  "generatedAt": "2026-12-06T06:22:01.717Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -18,8 +18,8 @@
     "maxCount": 3
   },
   "stats": {
-    "films": 299,
-    "daysActive": 219,
+    "films": 300,
+    "daysActive": 220,
     "streak": 21,
     "streakFilms": 34,
     "rewatches": 25,
@@ -12000,10 +12000,24 @@
       "date": "2026-12-05",
       "week": 100,
       "weekday": 6,
-      "count": 0,
-      "ratingAvg": null,
-      "films": [],
-      "level": 0,
+      "count": 1,
+      "ratingAvg": 4,
+      "films": [
+        {
+          "title": "Clayface",
+          "year": "2026",
+          "rating": 4,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/kunal_unsolved/film/clayface/",
+          "reviewed": true,
+          "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/clayface/",
+          "filmUid": "film:1284636",
+          "lid": "RTVm",
+          "slug": "clayface"
+        }
+      ],
+      "level": 2,
       "inRange": true,
       "url": "https://letterboxd.com/kunal_unsolved/diary/films/for/2026/12/05/"
     },
@@ -17933,13 +17947,48 @@
         }
       ],
       "url": "https://letterboxd.com/kunal_unsolved/diary/films/for/2026/12/04/"
+    },
+    {
+      "date": "2026-12-05",
+      "count": 1,
+      "ratingAvg": 4,
+      "films": [
+        {
+          "title": "Clayface",
+          "year": "2026",
+          "rating": 4,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/kunal_unsolved/film/clayface/",
+          "reviewed": true,
+          "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/clayface/",
+          "filmUid": "film:1284636",
+          "lid": "RTVm",
+          "slug": "clayface"
+        }
+      ],
+      "url": "https://letterboxd.com/kunal_unsolved/diary/films/for/2026/12/05/"
     }
   ],
   "onThisDay": {
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "films": []
   },
   "recent": [
+    {
+      "date": "2026-12-05",
+      "title": "Clayface",
+      "year": "2026",
+      "rating": 4,
+      "rewatch": false,
+      "liked": false,
+      "url": "https://letterboxd.com/kunal_unsolved/film/clayface/",
+      "reviewed": true,
+      "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/clayface/",
+      "filmUid": "film:1284636",
+      "lid": "RTVm",
+      "slug": "clayface"
+    },
     {
       "date": "2026-12-04",
       "title": "Good Newwz",
@@ -18149,23 +18198,23 @@
       "filmUid": "film:1106008",
       "lid": "Kpeo",
       "slug": "saali-mohabbat"
-    },
-    {
-      "date": "2026-11-21",
-      "title": "Tere Ishk Mein",
-      "year": "2025",
-      "rating": 3.5,
-      "rewatch": false,
-      "liked": false,
-      "url": "https://letterboxd.com/kunal_unsolved/film/tere-ishk-mein/",
-      "reviewed": true,
-      "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/tere-ishk-mein/",
-      "filmUid": "film:1030068",
-      "lid": "HdG0",
-      "slug": "tere-ishk-mein"
     }
   ],
   "diary": [
+    {
+      "date": "2026-12-05",
+      "title": "Clayface",
+      "year": "2026",
+      "rating": 4,
+      "rewatch": false,
+      "liked": false,
+      "url": "https://letterboxd.com/kunal_unsolved/film/clayface/",
+      "reviewed": true,
+      "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/clayface/",
+      "filmUid": "film:1284636",
+      "lid": "RTVm",
+      "slug": "clayface"
+    },
     {
       "date": "2026-12-04",
       "title": "Good Newwz",
@@ -22841,27 +22890,27 @@
     "2026": {
       "scope": "year",
       "films": null,
-      "entries": 277,
-      "distinctFilms": 267,
+      "entries": 278,
+      "distinctFilms": 268,
       "firstEntry": "2026-01-03",
-      "lastEntry": "2026-12-04",
-      "spanDays": 336,
-      "daysActive": 199,
+      "lastEntry": "2026-12-05",
+      "spanDays": 337,
+      "daysActive": 200,
       "multiFilmDays": 64,
       "rewatches": 24,
       "liked": 0,
-      "rated": 276,
+      "rated": 277,
       "releaseBreakdown": {
-        "sameYear": 63,
+        "sameYear": 64,
         "older": 214,
         "other": 0
       },
       "watchBreakdown": {
-        "firstWatches": 253,
+        "firstWatches": 254,
         "rewatches": 24
       },
       "reviewBreakdown": {
-        "reviewed": 224,
+        "reviewed": 225,
         "notReviewed": 53
       },
       "averageRating": 3.1,
@@ -22886,8 +22935,8 @@
       "perYear": [
         {
           "year": 2026,
-          "films": 277,
-          "days": 199
+          "films": 278,
+          "days": 200
         }
       ],
       "perWeekday": [
@@ -22897,7 +22946,7 @@
         33,
         47,
         42,
-        45
+        46
       ],
       "perMonthOfYear": [
         33,
@@ -22911,7 +22960,7 @@
         28,
         24,
         23,
-        3
+        4
       ],
       "monthSeries": [
         {
@@ -22960,7 +23009,7 @@
         },
         {
           "month": "2026-12",
-          "count": 3
+          "count": 4
         }
       ],
       "weekSeries": [
@@ -23256,7 +23305,7 @@
           "week": 49,
           "start": "2026-11-30",
           "end": "2026-12-06",
-          "count": 4
+          "count": 5
         },
         {
           "week": 50,
@@ -23314,7 +23363,7 @@
         },
         {
           "rating": 4,
-          "count": 58
+          "count": 59
         },
         {
           "rating": 4.5,
@@ -23353,7 +23402,7 @@
         {
           "decade": 2020,
           "label": "2020s",
-          "count": 175,
+          "count": 176,
           "averageRating": 3
         }
       ],
@@ -23546,46 +23595,46 @@
           "slug": "the-family-plan-2"
         },
         {
-          "n": 277,
+          "n": 278,
           "kind": "latest",
-          "date": "2026-12-04",
-          "title": "Good Newwz",
-          "year": "2019",
-          "rating": 0.5,
-          "url": "https://letterboxd.com/kunal_unsolved/film/good-newwz/",
+          "date": "2026-12-05",
+          "title": "Clayface",
+          "year": "2026",
+          "rating": 4,
+          "url": "https://letterboxd.com/kunal_unsolved/film/clayface/",
           "reviewed": true,
-          "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/good-newwz/",
-          "filmUid": "film:569359",
-          "lid": "nTa6",
-          "slug": "good-newwz"
+          "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/clayface/",
+          "filmUid": "film:1284636",
+          "lid": "RTVm",
+          "slug": "clayface"
         }
       ]
     }
   },
   "allTime": {
     "scope": "all",
-    "films": 408,
-    "entries": 299,
-    "distinctFilms": 287,
+    "films": 409,
+    "entries": 300,
+    "distinctFilms": 288,
     "firstEntry": "2025-11-07",
-    "lastEntry": "2026-12-04",
-    "spanDays": 393,
-    "daysActive": 219,
+    "lastEntry": "2026-12-05",
+    "spanDays": 394,
+    "daysActive": 220,
     "multiFilmDays": 66,
     "rewatches": 25,
     "liked": 0,
-    "rated": 298,
+    "rated": 299,
     "releaseBreakdown": {
-      "sameYear": 67,
+      "sameYear": 68,
       "older": 232,
       "other": 0
     },
     "watchBreakdown": {
-      "firstWatches": 274,
+      "firstWatches": 275,
       "rewatches": 25
     },
     "reviewBreakdown": {
-      "reviewed": 236,
+      "reviewed": 237,
       "notReviewed": 63
     },
     "averageRating": 3.1,
@@ -23615,8 +23664,8 @@
       },
       {
         "year": 2026,
-        "films": 277,
-        "days": 199
+        "films": 278,
+        "days": 200
       }
     ],
     "perWeekday": [
@@ -23626,7 +23675,7 @@
       36,
       50,
       46,
-      49
+      50
     ],
     "perMonthOfYear": [
       33,
@@ -23640,7 +23689,7 @@
       28,
       24,
       29,
-      19
+      20
     ],
     "monthSeries": [
       {
@@ -23697,7 +23746,7 @@
       },
       {
         "month": "2026-12",
-        "count": 3
+        "count": 4
       }
     ],
     "weekSeries": [],
@@ -23732,7 +23781,7 @@
       },
       {
         "rating": 4,
-        "count": 67
+        "count": 68
       },
       {
         "rating": 4.5,
@@ -23771,7 +23820,7 @@
       {
         "decade": 2020,
         "label": "2020s",
-        "count": 189,
+        "count": 190,
         "averageRating": 3
       }
     ],
@@ -23897,7 +23946,7 @@
         "averageRating": 4
       }
     ],
-    "milestoneStep": 50,
+    "milestoneStep": 100,
     "milestones": [
       {
         "n": 1,
@@ -23914,20 +23963,6 @@
         "slug": "dhokha-round-d-corner"
       },
       {
-        "n": 50,
-        "kind": "step",
-        "date": "2026-01-29",
-        "title": "Bridge to Terabithia",
-        "year": "2007",
-        "rating": 3,
-        "url": "https://letterboxd.com/kunal_unsolved/film/bridge-to-terabithia/",
-        "reviewed": false,
-        "reviewUrl": null,
-        "filmUid": "film:51117",
-        "lid": "28YG",
-        "slug": "bridge-to-terabithia"
-      },
-      {
         "n": 100,
         "kind": "step",
         "date": "2026-03-28",
@@ -23940,20 +23975,6 @@
         "filmUid": "film:51454",
         "lid": "29R2",
         "slug": "oldboy"
-      },
-      {
-        "n": 150,
-        "kind": "step",
-        "date": "2026-05-24",
-        "title": "Old",
-        "year": "2021",
-        "rating": 4.5,
-        "url": "https://letterboxd.com/kunal_unsolved/film/old-2021/",
-        "reviewed": true,
-        "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/old-2021/",
-        "filmUid": "film:558054",
-        "lid": "npKI",
-        "slug": "old-2021"
       },
       {
         "n": 200,
@@ -23970,32 +23991,18 @@
         "slug": "the-furious"
       },
       {
-        "n": 250,
+        "n": 300,
         "kind": "step",
-        "date": "2026-10-01",
-        "title": "Thunderbolts*",
-        "year": "2025",
-        "rating": 1.5,
-        "url": "https://letterboxd.com/kunal_unsolved/film/thunderbolts/",
+        "date": "2026-12-05",
+        "title": "Clayface",
+        "year": "2026",
+        "rating": 4,
+        "url": "https://letterboxd.com/kunal_unsolved/film/clayface/",
         "reviewed": true,
-        "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/thunderbolts/",
-        "filmUid": "film:887653",
-        "lid": "BfbQ",
-        "slug": "thunderbolts"
-      },
-      {
-        "n": 299,
-        "kind": "latest",
-        "date": "2026-12-04",
-        "title": "Good Newwz",
-        "year": "2019",
-        "rating": 0.5,
-        "url": "https://letterboxd.com/kunal_unsolved/film/good-newwz/",
-        "reviewed": true,
-        "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/good-newwz/",
-        "filmUid": "film:569359",
-        "lid": "nTa6",
-        "slug": "good-newwz"
+        "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/clayface/",
+        "filmUid": "film:1284636",
+        "lid": "RTVm",
+        "slug": "clayface"
       }
     ]
   }
