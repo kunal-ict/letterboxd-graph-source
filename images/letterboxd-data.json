@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-12-06T06:22:01.717Z",
+  "generatedAt": "2026-12-07T06:51:33.172Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -18,11 +18,11 @@
     "maxCount": 3
   },
   "stats": {
-    "films": 300,
-    "daysActive": 220,
+    "films": 302,
+    "daysActive": 221,
     "streak": 21,
     "streakFilms": 34,
-    "rewatches": 25,
+    "rewatches": 26,
     "liked": 0
   },
   "monthLabels": [
@@ -12025,10 +12025,37 @@
       "date": "2026-12-06",
       "week": 101,
       "weekday": 0,
-      "count": 0,
-      "ratingAvg": null,
-      "films": [],
-      "level": 0,
+      "count": 2,
+      "ratingAvg": 3.5,
+      "films": [
+        {
+          "title": "Chor Nikal Ke Bhaga",
+          "year": "2023",
+          "rating": 3,
+          "rewatch": true,
+          "liked": false,
+          "url": "https://letterboxd.com/kunal_unsolved/film/chor-nikal-ke-bhaga/1/",
+          "reviewed": true,
+          "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/chor-nikal-ke-bhaga/1/",
+          "filmUid": "film:917503",
+          "lid": "CuQm",
+          "slug": "chor-nikal-ke-bhaga"
+        },
+        {
+          "title": "Dalimb",
+          "year": "2026",
+          "rating": 4,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/kunal_unsolved/film/dalimb/",
+          "reviewed": true,
+          "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/dalimb/",
+          "filmUid": "film:1509980",
+          "lid": "11m9a",
+          "slug": "dalimb"
+        }
+      ],
+      "level": 3,
       "inRange": true,
       "url": "https://letterboxd.com/kunal_unsolved/diary/films/for/2026/12/06/"
     },
@@ -17968,13 +17995,90 @@
         }
       ],
       "url": "https://letterboxd.com/kunal_unsolved/diary/films/for/2026/12/05/"
+    },
+    {
+      "date": "2026-12-06",
+      "count": 2,
+      "ratingAvg": 3.5,
+      "films": [
+        {
+          "title": "Chor Nikal Ke Bhaga",
+          "year": "2023",
+          "rating": 3,
+          "rewatch": true,
+          "liked": false,
+          "url": "https://letterboxd.com/kunal_unsolved/film/chor-nikal-ke-bhaga/1/",
+          "reviewed": true,
+          "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/chor-nikal-ke-bhaga/1/",
+          "filmUid": "film:917503",
+          "lid": "CuQm",
+          "slug": "chor-nikal-ke-bhaga"
+        },
+        {
+          "title": "Dalimb",
+          "year": "2026",
+          "rating": 4,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/kunal_unsolved/film/dalimb/",
+          "reviewed": true,
+          "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/dalimb/",
+          "filmUid": "film:1509980",
+          "lid": "11m9a",
+          "slug": "dalimb"
+        }
+      ],
+      "url": "https://letterboxd.com/kunal_unsolved/diary/films/for/2026/12/06/"
     }
   ],
   "onThisDay": {
-    "date": "2026-12-06",
-    "films": []
+    "date": "2026-12-07",
+    "films": [
+      {
+        "date": "2025-12-07",
+        "title": "Bloodhounds",
+        "year": "2023",
+        "rating": 3,
+        "rewatch": false,
+        "liked": false,
+        "url": "https://letterboxd.com/kunal_unsolved/film/bloodhounds-2023/",
+        "reviewed": true,
+        "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/bloodhounds-2023/",
+        "filmUid": "film:1025362",
+        "lid": "H1qY",
+        "slug": "bloodhounds-2023"
+      }
+    ]
   },
   "recent": [
+    {
+      "date": "2026-12-06",
+      "title": "Chor Nikal Ke Bhaga",
+      "year": "2023",
+      "rating": 3,
+      "rewatch": true,
+      "liked": false,
+      "url": "https://letterboxd.com/kunal_unsolved/film/chor-nikal-ke-bhaga/1/",
+      "reviewed": true,
+      "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/chor-nikal-ke-bhaga/1/",
+      "filmUid": "film:917503",
+      "lid": "CuQm",
+      "slug": "chor-nikal-ke-bhaga"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Dalimb",
+      "year": "2026",
+      "rating": 4,
+      "rewatch": false,
+      "liked": false,
+      "url": "https://letterboxd.com/kunal_unsolved/film/dalimb/",
+      "reviewed": true,
+      "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/dalimb/",
+      "filmUid": "film:1509980",
+      "lid": "11m9a",
+      "slug": "dalimb"
+    },
     {
       "date": "2026-12-05",
       "title": "Clayface",
@@ -18170,37 +18274,37 @@
       "filmUid": "film:1489194",
       "lid": "10u4A",
       "slug": "mayookha"
-    },
-    {
-      "date": "2026-11-23",
-      "title": "Ramayana: Rise of a Legend",
-      "year": "2026",
-      "rating": 0.5,
-      "rewatch": false,
-      "liked": false,
-      "url": "https://letterboxd.com/kunal_unsolved/film/ramayana-rise-of-a-legend/",
-      "reviewed": true,
-      "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/ramayana-rise-of-a-legend/",
-      "filmUid": "film:582466",
-      "lid": "org8",
-      "slug": "ramayana-rise-of-a-legend"
-    },
-    {
-      "date": "2026-11-22",
-      "title": "Saali Mohabbat",
-      "year": "2024",
-      "rating": 2.5,
-      "rewatch": true,
-      "liked": false,
-      "url": "https://letterboxd.com/kunal_unsolved/film/saali-mohabbat/1/",
-      "reviewed": false,
-      "reviewUrl": null,
-      "filmUid": "film:1106008",
-      "lid": "Kpeo",
-      "slug": "saali-mohabbat"
     }
   ],
   "diary": [
+    {
+      "date": "2026-12-06",
+      "title": "Chor Nikal Ke Bhaga",
+      "year": "2023",
+      "rating": 3,
+      "rewatch": true,
+      "liked": false,
+      "url": "https://letterboxd.com/kunal_unsolved/film/chor-nikal-ke-bhaga/1/",
+      "reviewed": true,
+      "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/chor-nikal-ke-bhaga/1/",
+      "filmUid": "film:917503",
+      "lid": "CuQm",
+      "slug": "chor-nikal-ke-bhaga"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Dalimb",
+      "year": "2026",
+      "rating": 4,
+      "rewatch": false,
+      "liked": false,
+      "url": "https://letterboxd.com/kunal_unsolved/film/dalimb/",
+      "reviewed": true,
+      "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/dalimb/",
+      "filmUid": "film:1509980",
+      "lid": "11m9a",
+      "slug": "dalimb"
+    },
     {
       "date": "2026-12-05",
       "title": "Clayface",
@@ -22890,33 +22994,33 @@
     "2026": {
       "scope": "year",
       "films": null,
-      "entries": 278,
-      "distinctFilms": 268,
+      "entries": 280,
+      "distinctFilms": 270,
       "firstEntry": "2026-01-03",
-      "lastEntry": "2026-12-05",
-      "spanDays": 337,
-      "daysActive": 200,
-      "multiFilmDays": 64,
-      "rewatches": 24,
+      "lastEntry": "2026-12-06",
+      "spanDays": 338,
+      "daysActive": 201,
+      "multiFilmDays": 65,
+      "rewatches": 25,
       "liked": 0,
-      "rated": 277,
+      "rated": 279,
       "releaseBreakdown": {
-        "sameYear": 64,
-        "older": 214,
+        "sameYear": 65,
+        "older": 215,
         "other": 0
       },
       "watchBreakdown": {
-        "firstWatches": 254,
-        "rewatches": 24
+        "firstWatches": 255,
+        "rewatches": 25
       },
       "reviewBreakdown": {
-        "reviewed": 225,
+        "reviewed": 227,
         "notReviewed": 53
       },
       "averageRating": 3.1,
-      "perDay": 0.82,
+      "perDay": 0.83,
       "perWeek": 5.8,
-      "perMonth": 25.1,
+      "perMonth": 25.2,
       "streak": {
         "length": 21,
         "startDate": "2026-01-20",
@@ -22935,12 +23039,12 @@
       "perYear": [
         {
           "year": 2026,
-          "films": 278,
-          "days": 200
+          "films": 280,
+          "days": 201
         }
       ],
       "perWeekday": [
-        44,
+        46,
         33,
         33,
         33,
@@ -22960,7 +23064,7 @@
         28,
         24,
         23,
-        4
+        6
       ],
       "monthSeries": [
         {
@@ -23009,7 +23113,7 @@
         },
         {
           "month": "2026-12",
-          "count": 4
+          "count": 6
         }
       ],
       "weekSeries": [
@@ -23305,7 +23409,7 @@
           "week": 49,
           "start": "2026-11-30",
           "end": "2026-12-06",
-          "count": 5
+          "count": 7
         },
         {
           "week": 50,
@@ -23355,7 +23459,7 @@
         },
         {
           "rating": 3,
-          "count": 51
+          "count": 52
         },
         {
           "rating": 3.5,
@@ -23363,7 +23467,7 @@
         },
         {
           "rating": 4,
-          "count": 59
+          "count": 60
         },
         {
           "rating": 4.5,
@@ -23402,7 +23506,7 @@
         {
           "decade": 2020,
           "label": "2020s",
-          "count": 176,
+          "count": 178,
           "averageRating": 3
         }
       ],
@@ -23595,52 +23699,52 @@
           "slug": "the-family-plan-2"
         },
         {
-          "n": 278,
+          "n": 280,
           "kind": "latest",
-          "date": "2026-12-05",
-          "title": "Clayface",
+          "date": "2026-12-06",
+          "title": "Dalimb",
           "year": "2026",
           "rating": 4,
-          "url": "https://letterboxd.com/kunal_unsolved/film/clayface/",
+          "url": "https://letterboxd.com/kunal_unsolved/film/dalimb/",
           "reviewed": true,
-          "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/clayface/",
-          "filmUid": "film:1284636",
-          "lid": "RTVm",
-          "slug": "clayface"
+          "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/dalimb/",
+          "filmUid": "film:1509980",
+          "lid": "11m9a",
+          "slug": "dalimb"
         }
       ]
     }
   },
   "allTime": {
     "scope": "all",
-    "films": 409,
-    "entries": 300,
-    "distinctFilms": 288,
+    "films": 410,
+    "entries": 302,
+    "distinctFilms": 290,
     "firstEntry": "2025-11-07",
-    "lastEntry": "2026-12-05",
-    "spanDays": 394,
-    "daysActive": 220,
-    "multiFilmDays": 66,
-    "rewatches": 25,
+    "lastEntry": "2026-12-06",
+    "spanDays": 395,
+    "daysActive": 221,
+    "multiFilmDays": 67,
+    "rewatches": 26,
     "liked": 0,
-    "rated": 299,
+    "rated": 301,
     "releaseBreakdown": {
-      "sameYear": 68,
-      "older": 232,
+      "sameYear": 69,
+      "older": 233,
       "other": 0
     },
     "watchBreakdown": {
-      "firstWatches": 275,
-      "rewatches": 25
+      "firstWatches": 276,
+      "rewatches": 26
     },
     "reviewBreakdown": {
-      "reviewed": 237,
+      "reviewed": 239,
       "notReviewed": 63
     },
     "averageRating": 3.1,
     "perDay": 0.76,
-    "perWeek": 5.3,
-    "perMonth": 23.2,
+    "perWeek": 5.4,
+    "perMonth": 23.3,
     "streak": {
       "length": 21,
       "startDate": "2026-01-20",
@@ -23664,12 +23768,12 @@
       },
       {
         "year": 2026,
-        "films": 278,
-        "days": 200
+        "films": 280,
+        "days": 201
       }
     ],
     "perWeekday": [
-      48,
+      50,
       37,
       33,
       36,
@@ -23689,7 +23793,7 @@
       28,
       24,
       29,
-      20
+      22
     ],
     "monthSeries": [
       {
@@ -23746,7 +23850,7 @@
       },
       {
         "month": "2026-12",
-        "count": 4
+        "count": 6
       }
     ],
     "weekSeries": [],
@@ -23773,7 +23877,7 @@
       },
       {
         "rating": 3,
-        "count": 56
+        "count": 57
       },
       {
         "rating": 3.5,
@@ -23781,7 +23885,7 @@
       },
       {
         "rating": 4,
-        "count": 68
+        "count": 69
       },
       {
         "rating": 4.5,
@@ -23820,7 +23924,7 @@
       {
         "decade": 2020,
         "label": "2020s",
-        "count": 190,
+        "count": 192,
         "averageRating": 3
       }
     ],
@@ -24003,6 +24107,20 @@
         "filmUid": "film:1284636",
         "lid": "RTVm",
         "slug": "clayface"
+      },
+      {
+        "n": 302,
+        "kind": "latest",
+        "date": "2026-12-06",
+        "title": "Dalimb",
+        "year": "2026",
+        "rating": 4,
+        "url": "https://letterboxd.com/kunal_unsolved/film/dalimb/",
+        "reviewed": true,
+        "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/dalimb/",
+        "filmUid": "film:1509980",
+        "lid": "11m9a",
+        "slug": "dalimb"
       }
     ]
   }

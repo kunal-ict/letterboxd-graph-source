@@ -486,6 +486,18 @@
       "runtime": 109,
       "averageRating": 3.7,
       "fetchedAt": "2026-12-06T06:22:02.752Z"
+    },
+    "https://letterboxd.com/film/dalimb/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/5/0/9/9/8/0/1509980-dalimb-0-600-0-900-crop.jpg?v=a2e8c02618",
+      "runtime": 123,
+      "averageRating": null,
+      "fetchedAt": "2026-12-07T06:51:33.535Z"
+    },
+    "https://letterboxd.com/film/chor-nikal-ke-bhaga/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/9/1/7/5/0/3/917503-chor-nikal-ke-bhaga-0-600-0-900-crop.jpg?v=5389206c7c",
+      "runtime": 110,
+      "averageRating": 2.96,
+      "fetchedAt": "2026-12-07T06:51:33.736Z"
     }
   }
 }
