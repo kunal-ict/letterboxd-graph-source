@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-12-07T06:51:33.172Z",
+  "generatedAt": "2026-12-08T10:11:50.233Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -18032,21 +18032,21 @@
     }
   ],
   "onThisDay": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "films": [
       {
-        "date": "2025-12-07",
-        "title": "Bloodhounds",
-        "year": "2023",
-        "rating": 3,
+        "date": "2025-12-08",
+        "title": "Stephen",
+        "year": "2025",
+        "rating": 3.5,
         "rewatch": false,
         "liked": false,
-        "url": "https://letterboxd.com/kunal_unsolved/film/bloodhounds-2023/",
-        "reviewed": true,
-        "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/bloodhounds-2023/",
-        "filmUid": "film:1025362",
-        "lid": "H1qY",
-        "slug": "bloodhounds-2023"
+        "url": "https://letterboxd.com/kunal_unsolved/film/stephen-2025/",
+        "reviewed": false,
+        "reviewUrl": null,
+        "filmUid": "film:1435310",
+        "lid": "YdTC",
+        "slug": "stephen-2025"
       }
     ]
   },
