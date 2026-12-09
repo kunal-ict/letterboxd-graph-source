@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-12-08T10:11:50.233Z",
+  "generatedAt": "2026-12-09T10:12:17.818Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -18032,23 +18032,8 @@
     }
   ],
   "onThisDay": {
-    "date": "2026-12-08",
-    "films": [
-      {
-        "date": "2025-12-08",
-        "title": "Stephen",
-        "year": "2025",
-        "rating": 3.5,
-        "rewatch": false,
-        "liked": false,
-        "url": "https://letterboxd.com/kunal_unsolved/film/stephen-2025/",
-        "reviewed": false,
-        "reviewUrl": null,
-        "filmUid": "film:1435310",
-        "lid": "YdTC",
-        "slug": "stephen-2025"
-      }
-    ]
+    "date": "2026-12-09",
+    "films": []
   },
   "recent": [
     {
