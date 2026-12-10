@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-12-09T10:12:17.818Z",
+  "generatedAt": "2026-12-10T13:32:56.560Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -18,11 +18,11 @@
     "maxCount": 3
   },
   "stats": {
-    "films": 302,
-    "daysActive": 221,
+    "films": 304,
+    "daysActive": 222,
     "streak": 21,
     "streakFilms": 34,
-    "rewatches": 26,
+    "rewatches": 27,
     "liked": 0
   },
   "monthLabels": [
@@ -12096,10 +12096,37 @@
       "date": "2026-12-10",
       "week": 101,
       "weekday": 4,
-      "count": 0,
-      "ratingAvg": null,
-      "films": [],
-      "level": 0,
+      "count": 2,
+      "ratingAvg": 2.8,
+      "films": [
+        {
+          "title": "Crew",
+          "year": "2024",
+          "rating": 2.5,
+          "rewatch": true,
+          "liked": false,
+          "url": "https://letterboxd.com/kunal_unsolved/film/crew-2024/",
+          "reviewed": false,
+          "reviewUrl": null,
+          "filmUid": "film:943374",
+          "lid": "DA96",
+          "slug": "crew-2024"
+        },
+        {
+          "title": "The Perfect Host",
+          "year": "2010",
+          "rating": 3,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/kunal_unsolved/film/the-perfect-host/",
+          "reviewed": true,
+          "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/the-perfect-host/",
+          "filmUid": "film:3402",
+          "lid": "8QI",
+          "slug": "the-perfect-host"
+        }
+      ],
+      "level": 3,
       "inRange": true,
       "url": "https://letterboxd.com/kunal_unsolved/diary/films/for/2026/12/10/"
     },
@@ -18029,13 +18056,104 @@
         }
       ],
       "url": "https://letterboxd.com/kunal_unsolved/diary/films/for/2026/12/06/"
+    },
+    {
+      "date": "2026-12-10",
+      "count": 2,
+      "ratingAvg": 2.8,
+      "films": [
+        {
+          "title": "Crew",
+          "year": "2024",
+          "rating": 2.5,
+          "rewatch": true,
+          "liked": false,
+          "url": "https://letterboxd.com/kunal_unsolved/film/crew-2024/",
+          "reviewed": false,
+          "reviewUrl": null,
+          "filmUid": "film:943374",
+          "lid": "DA96",
+          "slug": "crew-2024"
+        },
+        {
+          "title": "The Perfect Host",
+          "year": "2010",
+          "rating": 3,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/kunal_unsolved/film/the-perfect-host/",
+          "reviewed": true,
+          "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/the-perfect-host/",
+          "filmUid": "film:3402",
+          "lid": "8QI",
+          "slug": "the-perfect-host"
+        }
+      ],
+      "url": "https://letterboxd.com/kunal_unsolved/diary/films/for/2026/12/10/"
     }
   ],
   "onThisDay": {
-    "date": "2026-12-09",
-    "films": []
+    "date": "2026-12-10",
+    "films": [
+      {
+        "date": "2026-12-10",
+        "title": "Crew",
+        "year": "2024",
+        "rating": 2.5,
+        "rewatch": true,
+        "liked": false,
+        "url": "https://letterboxd.com/kunal_unsolved/film/crew-2024/",
+        "reviewed": false,
+        "reviewUrl": null,
+        "filmUid": "film:943374",
+        "lid": "DA96",
+        "slug": "crew-2024"
+      },
+      {
+        "date": "2026-12-10",
+        "title": "The Perfect Host",
+        "year": "2010",
+        "rating": 3,
+        "rewatch": false,
+        "liked": false,
+        "url": "https://letterboxd.com/kunal_unsolved/film/the-perfect-host/",
+        "reviewed": true,
+        "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/the-perfect-host/",
+        "filmUid": "film:3402",
+        "lid": "8QI",
+        "slug": "the-perfect-host"
+      }
+    ]
   },
   "recent": [
+    {
+      "date": "2026-12-10",
+      "title": "Crew",
+      "year": "2024",
+      "rating": 2.5,
+      "rewatch": true,
+      "liked": false,
+      "url": "https://letterboxd.com/kunal_unsolved/film/crew-2024/",
+      "reviewed": false,
+      "reviewUrl": null,
+      "filmUid": "film:943374",
+      "lid": "DA96",
+      "slug": "crew-2024"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "The Perfect Host",
+      "year": "2010",
+      "rating": 3,
+      "rewatch": false,
+      "liked": false,
+      "url": "https://letterboxd.com/kunal_unsolved/film/the-perfect-host/",
+      "reviewed": true,
+      "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/the-perfect-host/",
+      "filmUid": "film:3402",
+      "lid": "8QI",
+      "slug": "the-perfect-host"
+    },
     {
       "date": "2026-12-06",
       "title": "Chor Nikal Ke Bhaga",
@@ -18231,37 +18349,37 @@
       "filmUid": "film:1183135",
       "lid": "NDSe",
       "slug": "the-sheep-detectives"
-    },
-    {
-      "date": "2026-11-24",
-      "title": "Primetime",
-      "year": "2026",
-      "rating": 4,
-      "rewatch": false,
-      "liked": false,
-      "url": "https://letterboxd.com/kunal_unsolved/film/primetime-2026/",
-      "reviewed": true,
-      "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/primetime-2026/",
-      "filmUid": "film:1262019",
-      "lid": "QX5s",
-      "slug": "primetime-2026"
-    },
-    {
-      "date": "2026-11-23",
-      "title": "Mayookha",
-      "year": "2026",
-      "rating": 1,
-      "rewatch": false,
-      "liked": false,
-      "url": "https://letterboxd.com/kunal_unsolved/film/mayookha/",
-      "reviewed": true,
-      "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/mayookha/",
-      "filmUid": "film:1489194",
-      "lid": "10u4A",
-      "slug": "mayookha"
     }
   ],
   "diary": [
+    {
+      "date": "2026-12-10",
+      "title": "Crew",
+      "year": "2024",
+      "rating": 2.5,
+      "rewatch": true,
+      "liked": false,
+      "url": "https://letterboxd.com/kunal_unsolved/film/crew-2024/",
+      "reviewed": false,
+      "reviewUrl": null,
+      "filmUid": "film:943374",
+      "lid": "DA96",
+      "slug": "crew-2024"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "The Perfect Host",
+      "year": "2010",
+      "rating": 3,
+      "rewatch": false,
+      "liked": false,
+      "url": "https://letterboxd.com/kunal_unsolved/film/the-perfect-host/",
+      "reviewed": true,
+      "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/the-perfect-host/",
+      "filmUid": "film:3402",
+      "lid": "8QI",
+      "slug": "the-perfect-host"
+    },
     {
       "date": "2026-12-06",
       "title": "Chor Nikal Ke Bhaga",
@@ -22979,33 +23097,33 @@
     "2026": {
       "scope": "year",
       "films": null,
-      "entries": 280,
-      "distinctFilms": 270,
+      "entries": 282,
+      "distinctFilms": 272,
       "firstEntry": "2026-01-03",
-      "lastEntry": "2026-12-06",
-      "spanDays": 338,
-      "daysActive": 201,
-      "multiFilmDays": 65,
-      "rewatches": 25,
+      "lastEntry": "2026-12-10",
+      "spanDays": 342,
+      "daysActive": 202,
+      "multiFilmDays": 66,
+      "rewatches": 26,
       "liked": 0,
-      "rated": 279,
+      "rated": 281,
       "releaseBreakdown": {
         "sameYear": 65,
-        "older": 215,
+        "older": 217,
         "other": 0
       },
       "watchBreakdown": {
-        "firstWatches": 255,
-        "rewatches": 25
+        "firstWatches": 256,
+        "rewatches": 26
       },
       "reviewBreakdown": {
-        "reviewed": 227,
-        "notReviewed": 53
+        "reviewed": 228,
+        "notReviewed": 54
       },
       "averageRating": 3.1,
-      "perDay": 0.83,
+      "perDay": 0.82,
       "perWeek": 5.8,
-      "perMonth": 25.2,
+      "perMonth": 25.1,
       "streak": {
         "length": 21,
         "startDate": "2026-01-20",
@@ -23024,8 +23142,8 @@
       "perYear": [
         {
           "year": 2026,
-          "films": 280,
-          "days": 201
+          "films": 282,
+          "days": 202
         }
       ],
       "perWeekday": [
@@ -23033,7 +23151,7 @@
         33,
         33,
         33,
-        47,
+        49,
         42,
         46
       ],
@@ -23049,7 +23167,7 @@
         28,
         24,
         23,
-        6
+        8
       ],
       "monthSeries": [
         {
@@ -23098,7 +23216,7 @@
         },
         {
           "month": "2026-12",
-          "count": 6
+          "count": 8
         }
       ],
       "weekSeries": [
@@ -23400,7 +23518,7 @@
           "week": 50,
           "start": "2026-12-07",
           "end": "2026-12-13",
-          "count": 0
+          "count": 2
         },
         {
           "week": 51,
@@ -23440,11 +23558,11 @@
         },
         {
           "rating": 2.5,
-          "count": 32
+          "count": 33
         },
         {
           "rating": 3,
-          "count": 52
+          "count": 53
         },
         {
           "rating": 3.5,
@@ -23485,13 +23603,13 @@
         {
           "decade": 2010,
           "label": "2010s",
-          "count": 72,
+          "count": 73,
           "averageRating": 3
         },
         {
           "decade": 2020,
           "label": "2020s",
-          "count": 178,
+          "count": 179,
           "averageRating": 3
         }
       ],
@@ -23684,52 +23802,52 @@
           "slug": "the-family-plan-2"
         },
         {
-          "n": 280,
+          "n": 282,
           "kind": "latest",
-          "date": "2026-12-06",
-          "title": "Dalimb",
-          "year": "2026",
-          "rating": 4,
-          "url": "https://letterboxd.com/kunal_unsolved/film/dalimb/",
+          "date": "2026-12-10",
+          "title": "The Perfect Host",
+          "year": "2010",
+          "rating": 3,
+          "url": "https://letterboxd.com/kunal_unsolved/film/the-perfect-host/",
           "reviewed": true,
-          "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/dalimb/",
-          "filmUid": "film:1509980",
-          "lid": "11m9a",
-          "slug": "dalimb"
+          "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/the-perfect-host/",
+          "filmUid": "film:3402",
+          "lid": "8QI",
+          "slug": "the-perfect-host"
         }
       ]
     }
   },
   "allTime": {
     "scope": "all",
-    "films": 410,
-    "entries": 302,
-    "distinctFilms": 290,
+    "films": 412,
+    "entries": 304,
+    "distinctFilms": 292,
     "firstEntry": "2025-11-07",
-    "lastEntry": "2026-12-06",
-    "spanDays": 395,
-    "daysActive": 221,
-    "multiFilmDays": 67,
-    "rewatches": 26,
+    "lastEntry": "2026-12-10",
+    "spanDays": 399,
+    "daysActive": 222,
+    "multiFilmDays": 68,
+    "rewatches": 27,
     "liked": 0,
-    "rated": 301,
+    "rated": 303,
     "releaseBreakdown": {
       "sameYear": 69,
-      "older": 233,
+      "older": 235,
       "other": 0
     },
     "watchBreakdown": {
-      "firstWatches": 276,
-      "rewatches": 26
+      "firstWatches": 277,
+      "rewatches": 27
     },
     "reviewBreakdown": {
-      "reviewed": 239,
-      "notReviewed": 63
+      "reviewed": 240,
+      "notReviewed": 64
     },
     "averageRating": 3.1,
     "perDay": 0.76,
-    "perWeek": 5.4,
-    "perMonth": 23.3,
+    "perWeek": 5.3,
+    "perMonth": 23.2,
     "streak": {
       "length": 21,
       "startDate": "2026-01-20",
@@ -23753,8 +23871,8 @@
       },
       {
         "year": 2026,
-        "films": 280,
-        "days": 201
+        "films": 282,
+        "days": 202
       }
     ],
     "perWeekday": [
@@ -23762,7 +23880,7 @@
       37,
       33,
       36,
-      50,
+      52,
       46,
       50
     ],
@@ -23778,7 +23896,7 @@
       28,
       24,
       29,
-      22
+      24
     ],
     "monthSeries": [
       {
@@ -23835,7 +23953,7 @@
       },
       {
         "month": "2026-12",
-        "count": 6
+        "count": 8
       }
     ],
     "weekSeries": [],
@@ -23858,11 +23976,11 @@
       },
       {
         "rating": 2.5,
-        "count": 34
+        "count": 35
       },
       {
         "rating": 3,
-        "count": 57
+        "count": 58
       },
       {
         "rating": 3.5,
@@ -23903,13 +24021,13 @@
       {
         "decade": 2010,
         "label": "2010s",
-        "count": 77,
+        "count": 78,
         "averageRating": 3
       },
       {
         "decade": 2020,
         "label": "2020s",
-        "count": 192,
+        "count": 193,
         "averageRating": 3
       }
     ],
@@ -24094,18 +24212,18 @@
         "slug": "clayface"
       },
       {
-        "n": 302,
+        "n": 304,
         "kind": "latest",
-        "date": "2026-12-06",
-        "title": "Dalimb",
-        "year": "2026",
-        "rating": 4,
-        "url": "https://letterboxd.com/kunal_unsolved/film/dalimb/",
+        "date": "2026-12-10",
+        "title": "The Perfect Host",
+        "year": "2010",
+        "rating": 3,
+        "url": "https://letterboxd.com/kunal_unsolved/film/the-perfect-host/",
         "reviewed": true,
-        "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/dalimb/",
-        "filmUid": "film:1509980",
-        "lid": "11m9a",
-        "slug": "dalimb"
+        "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/the-perfect-host/",
+        "filmUid": "film:3402",
+        "lid": "8QI",
+        "slug": "the-perfect-host"
       }
     ]
   }

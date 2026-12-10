@@ -498,6 +498,12 @@
       "runtime": 110,
       "averageRating": 2.96,
       "fetchedAt": "2026-12-07T06:51:33.736Z"
+    },
+    "https://letterboxd.com/film/the-perfect-host/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/3/4/0/2/3402-the-perfect-host-0-600-0-900-crop.jpg?v=1342d236e7",
+      "runtime": 93,
+      "averageRating": 3.16,
+      "fetchedAt": "2026-12-10T13:32:57.747Z"
     }
   }
 }
