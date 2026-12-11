@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-12-10T13:32:56.560Z",
+  "generatedAt": "2026-12-11T14:04:32.173Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -18,8 +18,8 @@
     "maxCount": 3
   },
   "stats": {
-    "films": 304,
-    "daysActive": 222,
+    "films": 305,
+    "daysActive": 223,
     "streak": 21,
     "streakFilms": 34,
     "rewatches": 27,
@@ -12134,10 +12134,24 @@
       "date": "2026-12-11",
       "week": 101,
       "weekday": 5,
-      "count": 0,
-      "ratingAvg": null,
-      "films": [],
-      "level": 0,
+      "count": 1,
+      "ratingAvg": 4,
+      "films": [
+        {
+          "title": "Prahaar: The Untold Story of Ujjwal Nikam",
+          "year": "2026",
+          "rating": 4,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/kunal_unsolved/film/prahaar-the-untold-story-of-ujjwal-nikam/",
+          "reviewed": true,
+          "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/prahaar-the-untold-story-of-ujjwal-nikam/",
+          "filmUid": "film:974284",
+          "lid": "ESyA",
+          "slug": "prahaar-the-untold-story-of-ujjwal-nikam"
+        }
+      ],
+      "level": 2,
       "inRange": true,
       "url": "https://letterboxd.com/kunal_unsolved/diary/films/for/2026/12/11/"
     },
@@ -18090,42 +18104,63 @@
         }
       ],
       "url": "https://letterboxd.com/kunal_unsolved/diary/films/for/2026/12/10/"
+    },
+    {
+      "date": "2026-12-11",
+      "count": 1,
+      "ratingAvg": 4,
+      "films": [
+        {
+          "title": "Prahaar: The Untold Story of Ujjwal Nikam",
+          "year": "2026",
+          "rating": 4,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/kunal_unsolved/film/prahaar-the-untold-story-of-ujjwal-nikam/",
+          "reviewed": true,
+          "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/prahaar-the-untold-story-of-ujjwal-nikam/",
+          "filmUid": "film:974284",
+          "lid": "ESyA",
+          "slug": "prahaar-the-untold-story-of-ujjwal-nikam"
+        }
+      ],
+      "url": "https://letterboxd.com/kunal_unsolved/diary/films/for/2026/12/11/"
     }
   ],
   "onThisDay": {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "films": [
       {
-        "date": "2026-12-10",
-        "title": "Crew",
-        "year": "2024",
-        "rating": 2.5,
-        "rewatch": true,
-        "liked": false,
-        "url": "https://letterboxd.com/kunal_unsolved/film/crew-2024/",
-        "reviewed": false,
-        "reviewUrl": null,
-        "filmUid": "film:943374",
-        "lid": "DA96",
-        "slug": "crew-2024"
-      },
-      {
-        "date": "2026-12-10",
-        "title": "The Perfect Host",
-        "year": "2010",
-        "rating": 3,
+        "date": "2026-12-11",
+        "title": "Prahaar: The Untold Story of Ujjwal Nikam",
+        "year": "2026",
+        "rating": 4,
         "rewatch": false,
         "liked": false,
-        "url": "https://letterboxd.com/kunal_unsolved/film/the-perfect-host/",
+        "url": "https://letterboxd.com/kunal_unsolved/film/prahaar-the-untold-story-of-ujjwal-nikam/",
         "reviewed": true,
-        "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/the-perfect-host/",
-        "filmUid": "film:3402",
-        "lid": "8QI",
-        "slug": "the-perfect-host"
+        "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/prahaar-the-untold-story-of-ujjwal-nikam/",
+        "filmUid": "film:974284",
+        "lid": "ESyA",
+        "slug": "prahaar-the-untold-story-of-ujjwal-nikam"
       }
     ]
   },
   "recent": [
+    {
+      "date": "2026-12-11",
+      "title": "Prahaar: The Untold Story of Ujjwal Nikam",
+      "year": "2026",
+      "rating": 4,
+      "rewatch": false,
+      "liked": false,
+      "url": "https://letterboxd.com/kunal_unsolved/film/prahaar-the-untold-story-of-ujjwal-nikam/",
+      "reviewed": true,
+      "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/prahaar-the-untold-story-of-ujjwal-nikam/",
+      "filmUid": "film:974284",
+      "lid": "ESyA",
+      "slug": "prahaar-the-untold-story-of-ujjwal-nikam"
+    },
     {
       "date": "2026-12-10",
       "title": "Crew",
@@ -18335,23 +18370,23 @@
       "filmUid": "film:46947",
       "lid": "1Y86",
       "slug": "the-italian-job-2003"
-    },
+    }
+  ],
+  "diary": [
     {
-      "date": "2026-11-25",
-      "title": "The Sheep Detectives",
+      "date": "2026-12-11",
+      "title": "Prahaar: The Untold Story of Ujjwal Nikam",
       "year": "2026",
       "rating": 4,
       "rewatch": false,
       "liked": false,
-      "url": "https://letterboxd.com/kunal_unsolved/film/the-sheep-detectives/",
+      "url": "https://letterboxd.com/kunal_unsolved/film/prahaar-the-untold-story-of-ujjwal-nikam/",
       "reviewed": true,
-      "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/the-sheep-detectives/",
-      "filmUid": "film:1183135",
-      "lid": "NDSe",
-      "slug": "the-sheep-detectives"
-    }
-  ],
-  "diary": [
+      "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/prahaar-the-untold-story-of-ujjwal-nikam/",
+      "filmUid": "film:974284",
+      "lid": "ESyA",
+      "slug": "prahaar-the-untold-story-of-ujjwal-nikam"
+    },
     {
       "date": "2026-12-10",
       "title": "Crew",
@@ -23097,31 +23132,31 @@
     "2026": {
       "scope": "year",
       "films": null,
-      "entries": 282,
-      "distinctFilms": 272,
+      "entries": 283,
+      "distinctFilms": 273,
       "firstEntry": "2026-01-03",
-      "lastEntry": "2026-12-10",
-      "spanDays": 342,
-      "daysActive": 202,
+      "lastEntry": "2026-12-11",
+      "spanDays": 343,
+      "daysActive": 203,
       "multiFilmDays": 66,
       "rewatches": 26,
       "liked": 0,
-      "rated": 281,
+      "rated": 282,
       "releaseBreakdown": {
-        "sameYear": 65,
+        "sameYear": 66,
         "older": 217,
         "other": 0
       },
       "watchBreakdown": {
-        "firstWatches": 256,
+        "firstWatches": 257,
         "rewatches": 26
       },
       "reviewBreakdown": {
-        "reviewed": 228,
+        "reviewed": 229,
         "notReviewed": 54
       },
       "averageRating": 3.1,
-      "perDay": 0.82,
+      "perDay": 0.83,
       "perWeek": 5.8,
       "perMonth": 25.1,
       "streak": {
@@ -23142,8 +23177,8 @@
       "perYear": [
         {
           "year": 2026,
-          "films": 282,
-          "days": 202
+          "films": 283,
+          "days": 203
         }
       ],
       "perWeekday": [
@@ -23152,7 +23187,7 @@
         33,
         33,
         49,
-        42,
+        43,
         46
       ],
       "perMonthOfYear": [
@@ -23167,7 +23202,7 @@
         28,
         24,
         23,
-        8
+        9
       ],
       "monthSeries": [
         {
@@ -23216,7 +23251,7 @@
         },
         {
           "month": "2026-12",
-          "count": 8
+          "count": 9
         }
       ],
       "weekSeries": [
@@ -23518,7 +23553,7 @@
           "week": 50,
           "start": "2026-12-07",
           "end": "2026-12-13",
-          "count": 2
+          "count": 3
         },
         {
           "week": 51,
@@ -23570,7 +23605,7 @@
         },
         {
           "rating": 4,
-          "count": 60
+          "count": 61
         },
         {
           "rating": 4.5,
@@ -23609,7 +23644,7 @@
         {
           "decade": 2020,
           "label": "2020s",
-          "count": 179,
+          "count": 180,
           "averageRating": 3
         }
       ],
@@ -23802,46 +23837,46 @@
           "slug": "the-family-plan-2"
         },
         {
-          "n": 282,
+          "n": 283,
           "kind": "latest",
-          "date": "2026-12-10",
-          "title": "The Perfect Host",
-          "year": "2010",
-          "rating": 3,
-          "url": "https://letterboxd.com/kunal_unsolved/film/the-perfect-host/",
+          "date": "2026-12-11",
+          "title": "Prahaar: The Untold Story of Ujjwal Nikam",
+          "year": "2026",
+          "rating": 4,
+          "url": "https://letterboxd.com/kunal_unsolved/film/prahaar-the-untold-story-of-ujjwal-nikam/",
           "reviewed": true,
-          "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/the-perfect-host/",
-          "filmUid": "film:3402",
-          "lid": "8QI",
-          "slug": "the-perfect-host"
+          "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/prahaar-the-untold-story-of-ujjwal-nikam/",
+          "filmUid": "film:974284",
+          "lid": "ESyA",
+          "slug": "prahaar-the-untold-story-of-ujjwal-nikam"
         }
       ]
     }
   },
   "allTime": {
     "scope": "all",
-    "films": 412,
-    "entries": 304,
-    "distinctFilms": 292,
+    "films": 413,
+    "entries": 305,
+    "distinctFilms": 293,
     "firstEntry": "2025-11-07",
-    "lastEntry": "2026-12-10",
-    "spanDays": 399,
-    "daysActive": 222,
+    "lastEntry": "2026-12-11",
+    "spanDays": 400,
+    "daysActive": 223,
     "multiFilmDays": 68,
     "rewatches": 27,
     "liked": 0,
-    "rated": 303,
+    "rated": 304,
     "releaseBreakdown": {
-      "sameYear": 69,
+      "sameYear": 70,
       "older": 235,
       "other": 0
     },
     "watchBreakdown": {
-      "firstWatches": 277,
+      "firstWatches": 278,
       "rewatches": 27
     },
     "reviewBreakdown": {
-      "reviewed": 240,
+      "reviewed": 241,
       "notReviewed": 64
     },
     "averageRating": 3.1,
@@ -23871,8 +23906,8 @@
       },
       {
         "year": 2026,
-        "films": 282,
-        "days": 202
+        "films": 283,
+        "days": 203
       }
     ],
     "perWeekday": [
@@ -23881,7 +23916,7 @@
       33,
       36,
       52,
-      46,
+      47,
       50
     ],
     "perMonthOfYear": [
@@ -23896,7 +23931,7 @@
       28,
       24,
       29,
-      24
+      25
     ],
     "monthSeries": [
       {
@@ -23953,7 +23988,7 @@
       },
       {
         "month": "2026-12",
-        "count": 8
+        "count": 9
       }
     ],
     "weekSeries": [],
@@ -23988,7 +24023,7 @@
       },
       {
         "rating": 4,
-        "count": 69
+        "count": 70
       },
       {
         "rating": 4.5,
@@ -24027,7 +24062,7 @@
       {
         "decade": 2020,
         "label": "2020s",
-        "count": 193,
+        "count": 194,
         "averageRating": 3
       }
     ],
@@ -24212,18 +24247,18 @@
         "slug": "clayface"
       },
       {
-        "n": 304,
+        "n": 305,
         "kind": "latest",
-        "date": "2026-12-10",
-        "title": "The Perfect Host",
-        "year": "2010",
-        "rating": 3,
-        "url": "https://letterboxd.com/kunal_unsolved/film/the-perfect-host/",
+        "date": "2026-12-11",
+        "title": "Prahaar: The Untold Story of Ujjwal Nikam",
+        "year": "2026",
+        "rating": 4,
+        "url": "https://letterboxd.com/kunal_unsolved/film/prahaar-the-untold-story-of-ujjwal-nikam/",
         "reviewed": true,
-        "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/the-perfect-host/",
-        "filmUid": "film:3402",
-        "lid": "8QI",
-        "slug": "the-perfect-host"
+        "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/prahaar-the-untold-story-of-ujjwal-nikam/",
+        "filmUid": "film:974284",
+        "lid": "ESyA",
+        "slug": "prahaar-the-untold-story-of-ujjwal-nikam"
       }
     ]
   }

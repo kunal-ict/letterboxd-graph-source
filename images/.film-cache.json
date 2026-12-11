@@ -504,6 +504,12 @@
       "runtime": 93,
       "averageRating": 3.16,
       "fetchedAt": "2026-12-10T13:32:57.747Z"
+    },
+    "https://letterboxd.com/film/prahaar-the-untold-story-of-ujjwal-nikam/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/9/7/4/2/8/4/974284-prahaar-2026-0-600-0-900-crop.jpg?v=62de0c8c38",
+      "runtime": 141,
+      "averageRating": 3.36,
+      "fetchedAt": "2026-12-11T14:04:32.986Z"
     }
   }
 }
