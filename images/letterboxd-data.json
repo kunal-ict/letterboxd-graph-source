@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-12-11T14:04:32.173Z",
+  "generatedAt": "2026-12-12T14:00:21.359Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -18128,23 +18128,8 @@
     }
   ],
   "onThisDay": {
-    "date": "2026-12-11",
-    "films": [
-      {
-        "date": "2026-12-11",
-        "title": "Prahaar: The Untold Story of Ujjwal Nikam",
-        "year": "2026",
-        "rating": 4,
-        "rewatch": false,
-        "liked": false,
-        "url": "https://letterboxd.com/kunal_unsolved/film/prahaar-the-untold-story-of-ujjwal-nikam/",
-        "reviewed": true,
-        "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/prahaar-the-untold-story-of-ujjwal-nikam/",
-        "filmUid": "film:974284",
-        "lid": "ESyA",
-        "slug": "prahaar-the-untold-story-of-ujjwal-nikam"
-      }
-    ]
+    "date": "2026-12-12",
+    "films": []
   },
   "recent": [
     {
