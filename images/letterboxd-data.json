@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-12-14T12:59:50.214Z",
+  "generatedAt": "2026-12-15T18:49:24.762Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -18,8 +18,8 @@
     "maxCount": 3
   },
   "stats": {
-    "films": 305,
-    "daysActive": 223,
+    "films": 306,
+    "daysActive": 224,
     "streak": 21,
     "streakFilms": 34,
     "rewatches": 27,
@@ -12192,10 +12192,24 @@
       "date": "2026-12-15",
       "week": 102,
       "weekday": 2,
-      "count": 0,
-      "ratingAvg": null,
-      "films": [],
-      "level": 0,
+      "count": 1,
+      "ratingAvg": 4,
+      "films": [
+        {
+          "title": "Phas Gaye Re Obama",
+          "year": "2010",
+          "rating": 4,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/kunal_unsolved/film/phas-gaye-re-obama/",
+          "reviewed": true,
+          "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/phas-gaye-re-obama/",
+          "filmUid": "film:9214",
+          "lid": "nY8",
+          "slug": "phas-gaye-re-obama"
+        }
+      ],
+      "level": 2,
       "inRange": true,
       "url": "https://letterboxd.com/kunal_unsolved/diary/films/for/2026/12/15/"
     },
@@ -18125,13 +18139,63 @@
         }
       ],
       "url": "https://letterboxd.com/kunal_unsolved/diary/films/for/2026/12/11/"
+    },
+    {
+      "date": "2026-12-15",
+      "count": 1,
+      "ratingAvg": 4,
+      "films": [
+        {
+          "title": "Phas Gaye Re Obama",
+          "year": "2010",
+          "rating": 4,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/kunal_unsolved/film/phas-gaye-re-obama/",
+          "reviewed": true,
+          "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/phas-gaye-re-obama/",
+          "filmUid": "film:9214",
+          "lid": "nY8",
+          "slug": "phas-gaye-re-obama"
+        }
+      ],
+      "url": "https://letterboxd.com/kunal_unsolved/diary/films/for/2026/12/15/"
     }
   ],
   "onThisDay": {
-    "date": "2026-12-14",
-    "films": []
+    "date": "2026-12-15",
+    "films": [
+      {
+        "date": "2026-12-15",
+        "title": "Phas Gaye Re Obama",
+        "year": "2010",
+        "rating": 4,
+        "rewatch": false,
+        "liked": false,
+        "url": "https://letterboxd.com/kunal_unsolved/film/phas-gaye-re-obama/",
+        "reviewed": true,
+        "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/phas-gaye-re-obama/",
+        "filmUid": "film:9214",
+        "lid": "nY8",
+        "slug": "phas-gaye-re-obama"
+      }
+    ]
   },
   "recent": [
+    {
+      "date": "2026-12-15",
+      "title": "Phas Gaye Re Obama",
+      "year": "2010",
+      "rating": 4,
+      "rewatch": false,
+      "liked": false,
+      "url": "https://letterboxd.com/kunal_unsolved/film/phas-gaye-re-obama/",
+      "reviewed": true,
+      "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/phas-gaye-re-obama/",
+      "filmUid": "film:9214",
+      "lid": "nY8",
+      "slug": "phas-gaye-re-obama"
+    },
     {
       "date": "2026-12-11",
       "title": "Prahaar: The Untold Story of Ujjwal Nikam",
@@ -18341,23 +18405,23 @@
       "filmUid": "film:579146",
       "lid": "oiCE",
       "slug": "mimi-2021"
-    },
-    {
-      "date": "2026-11-26",
-      "title": "The Italian Job",
-      "year": "2003",
-      "rating": 4,
-      "rewatch": false,
-      "liked": false,
-      "url": "https://letterboxd.com/kunal_unsolved/film/the-italian-job-2003/",
-      "reviewed": true,
-      "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/the-italian-job-2003/",
-      "filmUid": "film:46947",
-      "lid": "1Y86",
-      "slug": "the-italian-job-2003"
     }
   ],
   "diary": [
+    {
+      "date": "2026-12-15",
+      "title": "Phas Gaye Re Obama",
+      "year": "2010",
+      "rating": 4,
+      "rewatch": false,
+      "liked": false,
+      "url": "https://letterboxd.com/kunal_unsolved/film/phas-gaye-re-obama/",
+      "reviewed": true,
+      "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/phas-gaye-re-obama/",
+      "filmUid": "film:9214",
+      "lid": "nY8",
+      "slug": "phas-gaye-re-obama"
+    },
     {
       "date": "2026-12-11",
       "title": "Prahaar: The Untold Story of Ujjwal Nikam",
@@ -23117,33 +23181,33 @@
     "2026": {
       "scope": "year",
       "films": null,
-      "entries": 283,
-      "distinctFilms": 273,
+      "entries": 284,
+      "distinctFilms": 274,
       "firstEntry": "2026-01-03",
-      "lastEntry": "2026-12-11",
-      "spanDays": 343,
-      "daysActive": 203,
+      "lastEntry": "2026-12-15",
+      "spanDays": 347,
+      "daysActive": 204,
       "multiFilmDays": 66,
       "rewatches": 26,
       "liked": 0,
-      "rated": 282,
+      "rated": 283,
       "releaseBreakdown": {
         "sameYear": 66,
-        "older": 217,
+        "older": 218,
         "other": 0
       },
       "watchBreakdown": {
-        "firstWatches": 257,
+        "firstWatches": 258,
         "rewatches": 26
       },
       "reviewBreakdown": {
-        "reviewed": 229,
+        "reviewed": 230,
         "notReviewed": 54
       },
       "averageRating": 3.1,
-      "perDay": 0.83,
-      "perWeek": 5.8,
-      "perMonth": 25.1,
+      "perDay": 0.82,
+      "perWeek": 5.7,
+      "perMonth": 24.9,
       "streak": {
         "length": 21,
         "startDate": "2026-01-20",
@@ -23162,14 +23226,14 @@
       "perYear": [
         {
           "year": 2026,
-          "films": 283,
-          "days": 203
+          "films": 284,
+          "days": 204
         }
       ],
       "perWeekday": [
         46,
         33,
-        33,
+        34,
         33,
         49,
         43,
@@ -23187,7 +23251,7 @@
         28,
         24,
         23,
-        9
+        10
       ],
       "monthSeries": [
         {
@@ -23236,7 +23300,7 @@
         },
         {
           "month": "2026-12",
-          "count": 9
+          "count": 10
         }
       ],
       "weekSeries": [
@@ -23544,7 +23608,7 @@
           "week": 51,
           "start": "2026-12-14",
           "end": "2026-12-20",
-          "count": 0
+          "count": 1
         },
         {
           "week": 52,
@@ -23590,7 +23654,7 @@
         },
         {
           "rating": 4,
-          "count": 61
+          "count": 62
         },
         {
           "rating": 4.5,
@@ -23623,7 +23687,7 @@
         {
           "decade": 2010,
           "label": "2010s",
-          "count": 73,
+          "count": 74,
           "averageRating": 3
         },
         {
@@ -23822,52 +23886,52 @@
           "slug": "the-family-plan-2"
         },
         {
-          "n": 283,
+          "n": 284,
           "kind": "latest",
-          "date": "2026-12-11",
-          "title": "Prahaar: The Untold Story of Ujjwal Nikam",
-          "year": "2026",
+          "date": "2026-12-15",
+          "title": "Phas Gaye Re Obama",
+          "year": "2010",
           "rating": 4,
-          "url": "https://letterboxd.com/kunal_unsolved/film/prahaar-the-untold-story-of-ujjwal-nikam/",
+          "url": "https://letterboxd.com/kunal_unsolved/film/phas-gaye-re-obama/",
           "reviewed": true,
-          "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/prahaar-the-untold-story-of-ujjwal-nikam/",
-          "filmUid": "film:974284",
-          "lid": "ESyA",
-          "slug": "prahaar-the-untold-story-of-ujjwal-nikam"
+          "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/phas-gaye-re-obama/",
+          "filmUid": "film:9214",
+          "lid": "nY8",
+          "slug": "phas-gaye-re-obama"
         }
       ]
     }
   },
   "allTime": {
     "scope": "all",
-    "films": 413,
-    "entries": 305,
-    "distinctFilms": 293,
+    "films": 414,
+    "entries": 306,
+    "distinctFilms": 294,
     "firstEntry": "2025-11-07",
-    "lastEntry": "2026-12-11",
-    "spanDays": 400,
-    "daysActive": 223,
+    "lastEntry": "2026-12-15",
+    "spanDays": 404,
+    "daysActive": 224,
     "multiFilmDays": 68,
     "rewatches": 27,
     "liked": 0,
-    "rated": 304,
+    "rated": 305,
     "releaseBreakdown": {
       "sameYear": 70,
-      "older": 235,
+      "older": 236,
       "other": 0
     },
     "watchBreakdown": {
-      "firstWatches": 278,
+      "firstWatches": 279,
       "rewatches": 27
     },
     "reviewBreakdown": {
-      "reviewed": 241,
+      "reviewed": 242,
       "notReviewed": 64
     },
     "averageRating": 3.1,
     "perDay": 0.76,
     "perWeek": 5.3,
-    "perMonth": 23.2,
+    "perMonth": 23.1,
     "streak": {
       "length": 21,
       "startDate": "2026-01-20",
@@ -23891,14 +23955,14 @@
       },
       {
         "year": 2026,
-        "films": 283,
-        "days": 203
+        "films": 284,
+        "days": 204
       }
     ],
     "perWeekday": [
       50,
       37,
-      33,
+      34,
       36,
       52,
       47,
@@ -23916,7 +23980,7 @@
       28,
       24,
       29,
-      25
+      26
     ],
     "monthSeries": [
       {
@@ -23973,7 +24037,7 @@
       },
       {
         "month": "2026-12",
-        "count": 9
+        "count": 10
       }
     ],
     "weekSeries": [],
@@ -24008,7 +24072,7 @@
       },
       {
         "rating": 4,
-        "count": 70
+        "count": 71
       },
       {
         "rating": 4.5,
@@ -24041,7 +24105,7 @@
       {
         "decade": 2010,
         "label": "2010s",
-        "count": 78,
+        "count": 79,
         "averageRating": 3
       },
       {
@@ -24232,18 +24296,18 @@
         "slug": "clayface"
       },
       {
-        "n": 305,
+        "n": 306,
         "kind": "latest",
-        "date": "2026-12-11",
-        "title": "Prahaar: The Untold Story of Ujjwal Nikam",
-        "year": "2026",
+        "date": "2026-12-15",
+        "title": "Phas Gaye Re Obama",
+        "year": "2010",
         "rating": 4,
-        "url": "https://letterboxd.com/kunal_unsolved/film/prahaar-the-untold-story-of-ujjwal-nikam/",
+        "url": "https://letterboxd.com/kunal_unsolved/film/phas-gaye-re-obama/",
         "reviewed": true,
-        "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/prahaar-the-untold-story-of-ujjwal-nikam/",
-        "filmUid": "film:974284",
-        "lid": "ESyA",
-        "slug": "prahaar-the-untold-story-of-ujjwal-nikam"
+        "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/phas-gaye-re-obama/",
+        "filmUid": "film:9214",
+        "lid": "nY8",
+        "slug": "phas-gaye-re-obama"
       }
     ]
   }
