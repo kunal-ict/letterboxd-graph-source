@@ -516,6 +516,12 @@
       "runtime": 111,
       "averageRating": 3.43,
       "fetchedAt": "2026-12-15T18:49:25.493Z"
+    },
+    "https://letterboxd.com/film/avengers-doomsday/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/9/0/3/8/8/9/903889-avengers-doomsday-0-600-0-900-crop.jpg?v=200498b411",
+      "runtime": 152,
+      "averageRating": 3.02,
+      "fetchedAt": "2026-12-18T04:25:24.058Z"
     }
   }
 }

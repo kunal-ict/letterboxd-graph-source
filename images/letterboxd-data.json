@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-12-17T04:59:48.413Z",
+  "generatedAt": "2026-12-18T04:25:21.831Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -18,8 +18,8 @@
     "maxCount": 3
   },
   "stats": {
-    "films": 306,
-    "daysActive": 224,
+    "films": 307,
+    "daysActive": 225,
     "streak": 21,
     "streakFilms": 34,
     "rewatches": 27,
@@ -12228,10 +12228,24 @@
       "date": "2026-12-17",
       "week": 102,
       "weekday": 4,
-      "count": 0,
-      "ratingAvg": null,
-      "films": [],
-      "level": 0,
+      "count": 1,
+      "ratingAvg": 3.5,
+      "films": [
+        {
+          "title": "Avengers: Doomsday",
+          "year": "2026",
+          "rating": 3.5,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/kunal_unsolved/film/avengers-doomsday/",
+          "reviewed": true,
+          "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/avengers-doomsday/",
+          "filmUid": "film:903889",
+          "lid": "BVqy",
+          "slug": "avengers-doomsday"
+        }
+      ],
+      "level": 2,
       "inRange": true,
       "url": "https://letterboxd.com/kunal_unsolved/diary/films/for/2026/12/17/"
     },
@@ -18160,28 +18174,63 @@
         }
       ],
       "url": "https://letterboxd.com/kunal_unsolved/diary/films/for/2026/12/15/"
+    },
+    {
+      "date": "2026-12-17",
+      "count": 1,
+      "ratingAvg": 3.5,
+      "films": [
+        {
+          "title": "Avengers: Doomsday",
+          "year": "2026",
+          "rating": 3.5,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/kunal_unsolved/film/avengers-doomsday/",
+          "reviewed": true,
+          "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/avengers-doomsday/",
+          "filmUid": "film:903889",
+          "lid": "BVqy",
+          "slug": "avengers-doomsday"
+        }
+      ],
+      "url": "https://letterboxd.com/kunal_unsolved/diary/films/for/2026/12/17/"
     }
   ],
   "onThisDay": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "films": [
       {
-        "date": "2025-12-17",
-        "title": "Lucifer",
-        "year": "2019",
-        "rating": 4,
+        "date": "2025-12-18",
+        "title": "November Story",
+        "year": "2021",
+        "rating": 3.5,
         "rewatch": false,
         "liked": false,
-        "url": "https://letterboxd.com/kunal_unsolved/film/lucifer-2019/",
+        "url": "https://letterboxd.com/kunal_unsolved/film/november-story/",
         "reviewed": true,
-        "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/lucifer-2019/",
-        "filmUid": "film:493393",
-        "lid": "kHxw",
-        "slug": "lucifer-2019"
+        "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/november-story/",
+        "filmUid": "film:812828",
+        "lid": "y6xi",
+        "slug": "november-story"
       }
     ]
   },
   "recent": [
+    {
+      "date": "2026-12-17",
+      "title": "Avengers: Doomsday",
+      "year": "2026",
+      "rating": 3.5,
+      "rewatch": false,
+      "liked": false,
+      "url": "https://letterboxd.com/kunal_unsolved/film/avengers-doomsday/",
+      "reviewed": true,
+      "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/avengers-doomsday/",
+      "filmUid": "film:903889",
+      "lid": "BVqy",
+      "slug": "avengers-doomsday"
+    },
     {
       "date": "2026-12-15",
       "title": "Phas Gaye Re Obama",
@@ -18391,23 +18440,23 @@
       "filmUid": "film:583534",
       "lid": "ou2o",
       "slug": "ludo-2020"
-    },
-    {
-      "date": "2026-11-27",
-      "title": "Mimi",
-      "year": "2021",
-      "rating": 1.5,
-      "rewatch": false,
-      "liked": false,
-      "url": "https://letterboxd.com/kunal_unsolved/film/mimi-2021/",
-      "reviewed": true,
-      "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/mimi-2021/",
-      "filmUid": "film:579146",
-      "lid": "oiCE",
-      "slug": "mimi-2021"
     }
   ],
   "diary": [
+    {
+      "date": "2026-12-17",
+      "title": "Avengers: Doomsday",
+      "year": "2026",
+      "rating": 3.5,
+      "rewatch": false,
+      "liked": false,
+      "url": "https://letterboxd.com/kunal_unsolved/film/avengers-doomsday/",
+      "reviewed": true,
+      "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/avengers-doomsday/",
+      "filmUid": "film:903889",
+      "lid": "BVqy",
+      "slug": "avengers-doomsday"
+    },
     {
       "date": "2026-12-15",
       "title": "Phas Gaye Re Obama",
@@ -23181,27 +23230,27 @@
     "2026": {
       "scope": "year",
       "films": null,
-      "entries": 284,
-      "distinctFilms": 274,
+      "entries": 285,
+      "distinctFilms": 275,
       "firstEntry": "2026-01-03",
-      "lastEntry": "2026-12-15",
-      "spanDays": 347,
-      "daysActive": 204,
+      "lastEntry": "2026-12-17",
+      "spanDays": 349,
+      "daysActive": 205,
       "multiFilmDays": 66,
       "rewatches": 26,
       "liked": 0,
-      "rated": 283,
+      "rated": 284,
       "releaseBreakdown": {
-        "sameYear": 66,
+        "sameYear": 67,
         "older": 218,
         "other": 0
       },
       "watchBreakdown": {
-        "firstWatches": 258,
+        "firstWatches": 259,
         "rewatches": 26
       },
       "reviewBreakdown": {
-        "reviewed": 230,
+        "reviewed": 231,
         "notReviewed": 54
       },
       "averageRating": 3.1,
@@ -23226,8 +23275,8 @@
       "perYear": [
         {
           "year": 2026,
-          "films": 284,
-          "days": 204
+          "films": 285,
+          "days": 205
         }
       ],
       "perWeekday": [
@@ -23235,7 +23284,7 @@
         33,
         34,
         33,
-        49,
+        50,
         43,
         46
       ],
@@ -23251,7 +23300,7 @@
         28,
         24,
         23,
-        10
+        11
       ],
       "monthSeries": [
         {
@@ -23300,7 +23349,7 @@
         },
         {
           "month": "2026-12",
-          "count": 10
+          "count": 11
         }
       ],
       "weekSeries": [
@@ -23608,7 +23657,7 @@
           "week": 51,
           "start": "2026-12-14",
           "end": "2026-12-20",
-          "count": 1
+          "count": 2
         },
         {
           "week": 52,
@@ -23650,7 +23699,7 @@
         },
         {
           "rating": 3.5,
-          "count": 43
+          "count": 44
         },
         {
           "rating": 4,
@@ -23693,7 +23742,7 @@
         {
           "decade": 2020,
           "label": "2020s",
-          "count": 180,
+          "count": 181,
           "averageRating": 3
         }
       ],
@@ -23886,52 +23935,52 @@
           "slug": "the-family-plan-2"
         },
         {
-          "n": 284,
+          "n": 285,
           "kind": "latest",
-          "date": "2026-12-15",
-          "title": "Phas Gaye Re Obama",
-          "year": "2010",
-          "rating": 4,
-          "url": "https://letterboxd.com/kunal_unsolved/film/phas-gaye-re-obama/",
+          "date": "2026-12-17",
+          "title": "Avengers: Doomsday",
+          "year": "2026",
+          "rating": 3.5,
+          "url": "https://letterboxd.com/kunal_unsolved/film/avengers-doomsday/",
           "reviewed": true,
-          "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/phas-gaye-re-obama/",
-          "filmUid": "film:9214",
-          "lid": "nY8",
-          "slug": "phas-gaye-re-obama"
+          "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/avengers-doomsday/",
+          "filmUid": "film:903889",
+          "lid": "BVqy",
+          "slug": "avengers-doomsday"
         }
       ]
     }
   },
   "allTime": {
     "scope": "all",
-    "films": 414,
-    "entries": 306,
-    "distinctFilms": 294,
+    "films": 415,
+    "entries": 307,
+    "distinctFilms": 295,
     "firstEntry": "2025-11-07",
-    "lastEntry": "2026-12-15",
-    "spanDays": 404,
-    "daysActive": 224,
+    "lastEntry": "2026-12-17",
+    "spanDays": 406,
+    "daysActive": 225,
     "multiFilmDays": 68,
     "rewatches": 27,
     "liked": 0,
-    "rated": 305,
+    "rated": 306,
     "releaseBreakdown": {
-      "sameYear": 70,
+      "sameYear": 71,
       "older": 236,
       "other": 0
     },
     "watchBreakdown": {
-      "firstWatches": 279,
+      "firstWatches": 280,
       "rewatches": 27
     },
     "reviewBreakdown": {
-      "reviewed": 242,
+      "reviewed": 243,
       "notReviewed": 64
     },
     "averageRating": 3.1,
     "perDay": 0.76,
     "perWeek": 5.3,
-    "perMonth": 23.1,
+    "perMonth": 23,
     "streak": {
       "length": 21,
       "startDate": "2026-01-20",
@@ -23955,8 +24004,8 @@
       },
       {
         "year": 2026,
-        "films": 284,
-        "days": 204
+        "films": 285,
+        "days": 205
       }
     ],
     "perWeekday": [
@@ -23964,7 +24013,7 @@
       37,
       34,
       36,
-      52,
+      53,
       47,
       50
     ],
@@ -23980,7 +24029,7 @@
       28,
       24,
       29,
-      26
+      27
     ],
     "monthSeries": [
       {
@@ -24037,7 +24086,7 @@
       },
       {
         "month": "2026-12",
-        "count": 10
+        "count": 11
       }
     ],
     "weekSeries": [],
@@ -24068,7 +24117,7 @@
       },
       {
         "rating": 3.5,
-        "count": 46
+        "count": 47
       },
       {
         "rating": 4,
@@ -24111,7 +24160,7 @@
       {
         "decade": 2020,
         "label": "2020s",
-        "count": 194,
+        "count": 195,
         "averageRating": 3
       }
     ],
@@ -24296,18 +24345,18 @@
         "slug": "clayface"
       },
       {
-        "n": 306,
+        "n": 307,
         "kind": "latest",
-        "date": "2026-12-15",
-        "title": "Phas Gaye Re Obama",
-        "year": "2010",
-        "rating": 4,
-        "url": "https://letterboxd.com/kunal_unsolved/film/phas-gaye-re-obama/",
+        "date": "2026-12-17",
+        "title": "Avengers: Doomsday",
+        "year": "2026",
+        "rating": 3.5,
+        "url": "https://letterboxd.com/kunal_unsolved/film/avengers-doomsday/",
         "reviewed": true,
-        "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/phas-gaye-re-obama/",
-        "filmUid": "film:9214",
-        "lid": "nY8",
-        "slug": "phas-gaye-re-obama"
+        "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/avengers-doomsday/",
+        "filmUid": "film:903889",
+        "lid": "BVqy",
+        "slug": "avengers-doomsday"
       }
     ]
   }
