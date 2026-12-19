@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-12-18T04:25:21.831Z",
+  "generatedAt": "2026-12-19T04:20:18.848Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -18,8 +18,8 @@
     "maxCount": 3
   },
   "stats": {
-    "films": 307,
-    "daysActive": 225,
+    "films": 308,
+    "daysActive": 226,
     "streak": 21,
     "streakFilms": 34,
     "rewatches": 27,
@@ -12253,10 +12253,24 @@
       "date": "2026-12-18",
       "week": 102,
       "weekday": 5,
-      "count": 0,
-      "ratingAvg": null,
-      "films": [],
-      "level": 0,
+      "count": 1,
+      "ratingAvg": 2.5,
+      "films": [
+        {
+          "title": "Chor Nikal Ke Bhaga 2",
+          "year": "2026",
+          "rating": 2.5,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/kunal_unsolved/film/chor-nikal-ke-bhaga-2/",
+          "reviewed": true,
+          "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/chor-nikal-ke-bhaga-2/",
+          "filmUid": "film:1298382",
+          "lid": "StGs",
+          "slug": "chor-nikal-ke-bhaga-2"
+        }
+      ],
+      "level": 2,
       "inRange": true,
       "url": "https://letterboxd.com/kunal_unsolved/diary/films/for/2026/12/18/"
     },
@@ -18195,28 +18209,77 @@
         }
       ],
       "url": "https://letterboxd.com/kunal_unsolved/diary/films/for/2026/12/17/"
+    },
+    {
+      "date": "2026-12-18",
+      "count": 1,
+      "ratingAvg": 2.5,
+      "films": [
+        {
+          "title": "Chor Nikal Ke Bhaga 2",
+          "year": "2026",
+          "rating": 2.5,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/kunal_unsolved/film/chor-nikal-ke-bhaga-2/",
+          "reviewed": true,
+          "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/chor-nikal-ke-bhaga-2/",
+          "filmUid": "film:1298382",
+          "lid": "StGs",
+          "slug": "chor-nikal-ke-bhaga-2"
+        }
+      ],
+      "url": "https://letterboxd.com/kunal_unsolved/diary/films/for/2026/12/18/"
     }
   ],
   "onThisDay": {
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "films": [
       {
-        "date": "2025-12-18",
-        "title": "November Story",
-        "year": "2021",
-        "rating": 3.5,
+        "date": "2025-12-19",
+        "title": "Dead of Winter",
+        "year": "2025",
+        "rating": 2.5,
         "rewatch": false,
         "liked": false,
-        "url": "https://letterboxd.com/kunal_unsolved/film/november-story/",
+        "url": "https://letterboxd.com/kunal_unsolved/film/dead-of-winter-2025/",
+        "reviewed": false,
+        "reviewUrl": null,
+        "filmUid": "film:1118880",
+        "lid": "KWIw",
+        "slug": "dead-of-winter-2025"
+      },
+      {
+        "date": "2025-12-19",
+        "title": "The Great Flood",
+        "year": "2025",
+        "rating": 2,
+        "rewatch": false,
+        "liked": false,
+        "url": "https://letterboxd.com/kunal_unsolved/film/the-great-flood-2025/",
         "reviewed": true,
-        "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/november-story/",
-        "filmUid": "film:812828",
-        "lid": "y6xi",
-        "slug": "november-story"
+        "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/the-great-flood-2025/",
+        "filmUid": "film:884940",
+        "lid": "B88g",
+        "slug": "the-great-flood-2025"
       }
     ]
   },
   "recent": [
+    {
+      "date": "2026-12-18",
+      "title": "Chor Nikal Ke Bhaga 2",
+      "year": "2026",
+      "rating": 2.5,
+      "rewatch": false,
+      "liked": false,
+      "url": "https://letterboxd.com/kunal_unsolved/film/chor-nikal-ke-bhaga-2/",
+      "reviewed": true,
+      "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/chor-nikal-ke-bhaga-2/",
+      "filmUid": "film:1298382",
+      "lid": "StGs",
+      "slug": "chor-nikal-ke-bhaga-2"
+    },
     {
       "date": "2026-12-17",
       "title": "Avengers: Doomsday",
@@ -18426,23 +18489,23 @@
       "filmUid": "film:1274011",
       "lid": "RshE",
       "slug": "jeevan-ya-bheema-con"
-    },
-    {
-      "date": "2026-11-28",
-      "title": "Ludo",
-      "year": "2020",
-      "rating": 2.5,
-      "rewatch": false,
-      "liked": false,
-      "url": "https://letterboxd.com/kunal_unsolved/film/ludo-2020/",
-      "reviewed": true,
-      "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/ludo-2020/",
-      "filmUid": "film:583534",
-      "lid": "ou2o",
-      "slug": "ludo-2020"
     }
   ],
   "diary": [
+    {
+      "date": "2026-12-18",
+      "title": "Chor Nikal Ke Bhaga 2",
+      "year": "2026",
+      "rating": 2.5,
+      "rewatch": false,
+      "liked": false,
+      "url": "https://letterboxd.com/kunal_unsolved/film/chor-nikal-ke-bhaga-2/",
+      "reviewed": true,
+      "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/chor-nikal-ke-bhaga-2/",
+      "filmUid": "film:1298382",
+      "lid": "StGs",
+      "slug": "chor-nikal-ke-bhaga-2"
+    },
     {
       "date": "2026-12-17",
       "title": "Avengers: Doomsday",
@@ -23230,27 +23293,27 @@
     "2026": {
       "scope": "year",
       "films": null,
-      "entries": 285,
-      "distinctFilms": 275,
+      "entries": 286,
+      "distinctFilms": 276,
       "firstEntry": "2026-01-03",
-      "lastEntry": "2026-12-17",
-      "spanDays": 349,
-      "daysActive": 205,
+      "lastEntry": "2026-12-18",
+      "spanDays": 350,
+      "daysActive": 206,
       "multiFilmDays": 66,
       "rewatches": 26,
       "liked": 0,
-      "rated": 284,
+      "rated": 285,
       "releaseBreakdown": {
-        "sameYear": 67,
+        "sameYear": 68,
         "older": 218,
         "other": 0
       },
       "watchBreakdown": {
-        "firstWatches": 259,
+        "firstWatches": 260,
         "rewatches": 26
       },
       "reviewBreakdown": {
-        "reviewed": 231,
+        "reviewed": 232,
         "notReviewed": 54
       },
       "averageRating": 3.1,
@@ -23275,8 +23338,8 @@
       "perYear": [
         {
           "year": 2026,
-          "films": 285,
-          "days": 205
+          "films": 286,
+          "days": 206
         }
       ],
       "perWeekday": [
@@ -23285,7 +23348,7 @@
         34,
         33,
         50,
-        43,
+        44,
         46
       ],
       "perMonthOfYear": [
@@ -23300,7 +23363,7 @@
         28,
         24,
         23,
-        11
+        12
       ],
       "monthSeries": [
         {
@@ -23349,7 +23412,7 @@
         },
         {
           "month": "2026-12",
-          "count": 11
+          "count": 12
         }
       ],
       "weekSeries": [
@@ -23657,7 +23720,7 @@
           "week": 51,
           "start": "2026-12-14",
           "end": "2026-12-20",
-          "count": 2
+          "count": 3
         },
         {
           "week": 52,
@@ -23691,7 +23754,7 @@
         },
         {
           "rating": 2.5,
-          "count": 33
+          "count": 34
         },
         {
           "rating": 3,
@@ -23742,7 +23805,7 @@
         {
           "decade": 2020,
           "label": "2020s",
-          "count": 181,
+          "count": 182,
           "averageRating": 3
         }
       ],
@@ -23935,46 +23998,46 @@
           "slug": "the-family-plan-2"
         },
         {
-          "n": 285,
+          "n": 286,
           "kind": "latest",
-          "date": "2026-12-17",
-          "title": "Avengers: Doomsday",
+          "date": "2026-12-18",
+          "title": "Chor Nikal Ke Bhaga 2",
           "year": "2026",
-          "rating": 3.5,
-          "url": "https://letterboxd.com/kunal_unsolved/film/avengers-doomsday/",
+          "rating": 2.5,
+          "url": "https://letterboxd.com/kunal_unsolved/film/chor-nikal-ke-bhaga-2/",
           "reviewed": true,
-          "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/avengers-doomsday/",
-          "filmUid": "film:903889",
-          "lid": "BVqy",
-          "slug": "avengers-doomsday"
+          "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/chor-nikal-ke-bhaga-2/",
+          "filmUid": "film:1298382",
+          "lid": "StGs",
+          "slug": "chor-nikal-ke-bhaga-2"
         }
       ]
     }
   },
   "allTime": {
     "scope": "all",
-    "films": 415,
-    "entries": 307,
-    "distinctFilms": 295,
+    "films": 416,
+    "entries": 308,
+    "distinctFilms": 296,
     "firstEntry": "2025-11-07",
-    "lastEntry": "2026-12-17",
-    "spanDays": 406,
-    "daysActive": 225,
+    "lastEntry": "2026-12-18",
+    "spanDays": 407,
+    "daysActive": 226,
     "multiFilmDays": 68,
     "rewatches": 27,
     "liked": 0,
-    "rated": 306,
+    "rated": 307,
     "releaseBreakdown": {
-      "sameYear": 71,
+      "sameYear": 72,
       "older": 236,
       "other": 0
     },
     "watchBreakdown": {
-      "firstWatches": 280,
+      "firstWatches": 281,
       "rewatches": 27
     },
     "reviewBreakdown": {
-      "reviewed": 243,
+      "reviewed": 244,
       "notReviewed": 64
     },
     "averageRating": 3.1,
@@ -24004,8 +24067,8 @@
       },
       {
         "year": 2026,
-        "films": 285,
-        "days": 205
+        "films": 286,
+        "days": 206
       }
     ],
     "perWeekday": [
@@ -24014,7 +24077,7 @@
       34,
       36,
       53,
-      47,
+      48,
       50
     ],
     "perMonthOfYear": [
@@ -24029,7 +24092,7 @@
       28,
       24,
       29,
-      27
+      28
     ],
     "monthSeries": [
       {
@@ -24086,7 +24149,7 @@
       },
       {
         "month": "2026-12",
-        "count": 11
+        "count": 12
       }
     ],
     "weekSeries": [],
@@ -24109,7 +24172,7 @@
       },
       {
         "rating": 2.5,
-        "count": 35
+        "count": 36
       },
       {
         "rating": 3,
@@ -24160,7 +24223,7 @@
       {
         "decade": 2020,
         "label": "2020s",
-        "count": 195,
+        "count": 196,
         "averageRating": 3
       }
     ],
@@ -24345,18 +24408,18 @@
         "slug": "clayface"
       },
       {
-        "n": 307,
+        "n": 308,
         "kind": "latest",
-        "date": "2026-12-17",
-        "title": "Avengers: Doomsday",
+        "date": "2026-12-18",
+        "title": "Chor Nikal Ke Bhaga 2",
         "year": "2026",
-        "rating": 3.5,
-        "url": "https://letterboxd.com/kunal_unsolved/film/avengers-doomsday/",
+        "rating": 2.5,
+        "url": "https://letterboxd.com/kunal_unsolved/film/chor-nikal-ke-bhaga-2/",
         "reviewed": true,
-        "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/avengers-doomsday/",
-        "filmUid": "film:903889",
-        "lid": "BVqy",
-        "slug": "avengers-doomsday"
+        "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/chor-nikal-ke-bhaga-2/",
+        "filmUid": "film:1298382",
+        "lid": "StGs",
+        "slug": "chor-nikal-ke-bhaga-2"
       }
     ]
   }
