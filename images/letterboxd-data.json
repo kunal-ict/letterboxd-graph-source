@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-12-19T04:20:18.848Z",
+  "generatedAt": "2026-12-20T04:00:41.189Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -18233,37 +18233,8 @@
     }
   ],
   "onThisDay": {
-    "date": "2026-12-19",
-    "films": [
-      {
-        "date": "2025-12-19",
-        "title": "Dead of Winter",
-        "year": "2025",
-        "rating": 2.5,
-        "rewatch": false,
-        "liked": false,
-        "url": "https://letterboxd.com/kunal_unsolved/film/dead-of-winter-2025/",
-        "reviewed": false,
-        "reviewUrl": null,
-        "filmUid": "film:1118880",
-        "lid": "KWIw",
-        "slug": "dead-of-winter-2025"
-      },
-      {
-        "date": "2025-12-19",
-        "title": "The Great Flood",
-        "year": "2025",
-        "rating": 2,
-        "rewatch": false,
-        "liked": false,
-        "url": "https://letterboxd.com/kunal_unsolved/film/the-great-flood-2025/",
-        "reviewed": true,
-        "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/the-great-flood-2025/",
-        "filmUid": "film:884940",
-        "lid": "B88g",
-        "slug": "the-great-flood-2025"
-      }
-    ]
+    "date": "2026-12-20",
+    "films": []
   },
   "recent": [
     {
