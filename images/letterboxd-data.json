@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-12-20T04:00:41.189Z",
+  "generatedAt": "2026-12-21T04:33:34.613Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -18,11 +18,11 @@
     "maxCount": 3
   },
   "stats": {
-    "films": 308,
-    "daysActive": 226,
+    "films": 309,
+    "daysActive": 227,
     "streak": 21,
     "streakFilms": 34,
-    "rewatches": 27,
+    "rewatches": 28,
     "liked": 0
   },
   "monthLabels": [
@@ -12289,10 +12289,24 @@
       "date": "2026-12-20",
       "week": 103,
       "weekday": 0,
-      "count": 0,
-      "ratingAvg": null,
-      "films": [],
-      "level": 0,
+      "count": 1,
+      "ratingAvg": 2.5,
+      "films": [
+        {
+          "title": "Mutiny",
+          "year": "2026",
+          "rating": 2.5,
+          "rewatch": true,
+          "liked": false,
+          "url": "https://letterboxd.com/kunal_unsolved/film/mutiny-2026/1/",
+          "reviewed": true,
+          "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/mutiny-2026/1/",
+          "filmUid": "film:1171689",
+          "lid": "Na66",
+          "slug": "mutiny-2026"
+        }
+      ],
+      "level": 2,
       "inRange": true,
       "url": "https://letterboxd.com/kunal_unsolved/diary/films/for/2026/12/20/"
     },
@@ -18230,13 +18244,48 @@
         }
       ],
       "url": "https://letterboxd.com/kunal_unsolved/diary/films/for/2026/12/18/"
+    },
+    {
+      "date": "2026-12-20",
+      "count": 1,
+      "ratingAvg": 2.5,
+      "films": [
+        {
+          "title": "Mutiny",
+          "year": "2026",
+          "rating": 2.5,
+          "rewatch": true,
+          "liked": false,
+          "url": "https://letterboxd.com/kunal_unsolved/film/mutiny-2026/1/",
+          "reviewed": true,
+          "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/mutiny-2026/1/",
+          "filmUid": "film:1171689",
+          "lid": "Na66",
+          "slug": "mutiny-2026"
+        }
+      ],
+      "url": "https://letterboxd.com/kunal_unsolved/diary/films/for/2026/12/20/"
     }
   ],
   "onThisDay": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "films": []
   },
   "recent": [
+    {
+      "date": "2026-12-20",
+      "title": "Mutiny",
+      "year": "2026",
+      "rating": 2.5,
+      "rewatch": true,
+      "liked": false,
+      "url": "https://letterboxd.com/kunal_unsolved/film/mutiny-2026/1/",
+      "reviewed": true,
+      "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/mutiny-2026/1/",
+      "filmUid": "film:1171689",
+      "lid": "Na66",
+      "slug": "mutiny-2026"
+    },
     {
       "date": "2026-12-18",
       "title": "Chor Nikal Ke Bhaga 2",
@@ -18446,23 +18495,23 @@
       "filmUid": "film:462870",
       "lid": "jq8s",
       "slug": "deadpool-wolverine"
-    },
-    {
-      "date": "2026-11-28",
-      "title": "Jeevan Ya Bheema Con?",
-      "year": "2026",
-      "rating": 4,
-      "rewatch": false,
-      "liked": false,
-      "url": "https://letterboxd.com/kunal_unsolved/film/jeevan-ya-bheema-con/",
-      "reviewed": true,
-      "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/jeevan-ya-bheema-con/",
-      "filmUid": "film:1274011",
-      "lid": "RshE",
-      "slug": "jeevan-ya-bheema-con"
     }
   ],
   "diary": [
+    {
+      "date": "2026-12-20",
+      "title": "Mutiny",
+      "year": "2026",
+      "rating": 2.5,
+      "rewatch": true,
+      "liked": false,
+      "url": "https://letterboxd.com/kunal_unsolved/film/mutiny-2026/1/",
+      "reviewed": true,
+      "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/mutiny-2026/1/",
+      "filmUid": "film:1171689",
+      "lid": "Na66",
+      "slug": "mutiny-2026"
+    },
     {
       "date": "2026-12-18",
       "title": "Chor Nikal Ke Bhaga 2",
@@ -23264,33 +23313,33 @@
     "2026": {
       "scope": "year",
       "films": null,
-      "entries": 286,
+      "entries": 287,
       "distinctFilms": 276,
       "firstEntry": "2026-01-03",
-      "lastEntry": "2026-12-18",
-      "spanDays": 350,
-      "daysActive": 206,
+      "lastEntry": "2026-12-20",
+      "spanDays": 352,
+      "daysActive": 207,
       "multiFilmDays": 66,
-      "rewatches": 26,
+      "rewatches": 27,
       "liked": 0,
-      "rated": 285,
+      "rated": 286,
       "releaseBreakdown": {
-        "sameYear": 68,
+        "sameYear": 69,
         "older": 218,
         "other": 0
       },
       "watchBreakdown": {
         "firstWatches": 260,
-        "rewatches": 26
+        "rewatches": 27
       },
       "reviewBreakdown": {
-        "reviewed": 232,
+        "reviewed": 233,
         "notReviewed": 54
       },
       "averageRating": 3.1,
       "perDay": 0.82,
       "perWeek": 5.7,
-      "perMonth": 24.9,
+      "perMonth": 24.8,
       "streak": {
         "length": 21,
         "startDate": "2026-01-20",
@@ -23309,12 +23358,12 @@
       "perYear": [
         {
           "year": 2026,
-          "films": 286,
-          "days": 206
+          "films": 287,
+          "days": 207
         }
       ],
       "perWeekday": [
-        46,
+        47,
         33,
         34,
         33,
@@ -23334,7 +23383,7 @@
         28,
         24,
         23,
-        12
+        13
       ],
       "monthSeries": [
         {
@@ -23383,7 +23432,7 @@
         },
         {
           "month": "2026-12",
-          "count": 12
+          "count": 13
         }
       ],
       "weekSeries": [
@@ -23691,7 +23740,7 @@
           "week": 51,
           "start": "2026-12-14",
           "end": "2026-12-20",
-          "count": 3
+          "count": 4
         },
         {
           "week": 52,
@@ -23725,7 +23774,7 @@
         },
         {
           "rating": 2.5,
-          "count": 34
+          "count": 35
         },
         {
           "rating": 3,
@@ -23776,7 +23825,7 @@
         {
           "decade": 2020,
           "label": "2020s",
-          "count": 182,
+          "count": 183,
           "averageRating": 3
         }
       ],
@@ -23830,6 +23879,16 @@
           "slug": "in-the-grey-2026",
           "views": 2,
           "averageRating": 3
+        },
+        {
+          "title": "Mutiny",
+          "year": "2026",
+          "url": "https://letterboxd.com/kunal_unsolved/film/mutiny-2026/",
+          "filmUid": "film:1171689",
+          "lid": "Na66",
+          "slug": "mutiny-2026",
+          "views": 2,
+          "averageRating": 2
         },
         {
           "title": "Normal",
@@ -23969,18 +24028,18 @@
           "slug": "the-family-plan-2"
         },
         {
-          "n": 286,
+          "n": 287,
           "kind": "latest",
-          "date": "2026-12-18",
-          "title": "Chor Nikal Ke Bhaga 2",
+          "date": "2026-12-20",
+          "title": "Mutiny",
           "year": "2026",
           "rating": 2.5,
-          "url": "https://letterboxd.com/kunal_unsolved/film/chor-nikal-ke-bhaga-2/",
+          "url": "https://letterboxd.com/kunal_unsolved/film/mutiny-2026/1/",
           "reviewed": true,
-          "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/chor-nikal-ke-bhaga-2/",
-          "filmUid": "film:1298382",
-          "lid": "StGs",
-          "slug": "chor-nikal-ke-bhaga-2"
+          "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/mutiny-2026/1/",
+          "filmUid": "film:1171689",
+          "lid": "Na66",
+          "slug": "mutiny-2026"
         }
       ]
     }
@@ -23988,27 +24047,27 @@
   "allTime": {
     "scope": "all",
     "films": 416,
-    "entries": 308,
+    "entries": 309,
     "distinctFilms": 296,
     "firstEntry": "2025-11-07",
-    "lastEntry": "2026-12-18",
-    "spanDays": 407,
-    "daysActive": 226,
+    "lastEntry": "2026-12-20",
+    "spanDays": 409,
+    "daysActive": 227,
     "multiFilmDays": 68,
-    "rewatches": 27,
+    "rewatches": 28,
     "liked": 0,
-    "rated": 307,
+    "rated": 308,
     "releaseBreakdown": {
-      "sameYear": 72,
+      "sameYear": 73,
       "older": 236,
       "other": 0
     },
     "watchBreakdown": {
       "firstWatches": 281,
-      "rewatches": 27
+      "rewatches": 28
     },
     "reviewBreakdown": {
-      "reviewed": 244,
+      "reviewed": 245,
       "notReviewed": 64
     },
     "averageRating": 3.1,
@@ -24038,12 +24097,12 @@
       },
       {
         "year": 2026,
-        "films": 286,
-        "days": 206
+        "films": 287,
+        "days": 207
       }
     ],
     "perWeekday": [
-      50,
+      51,
       37,
       34,
       36,
@@ -24063,7 +24122,7 @@
       28,
       24,
       29,
-      28
+      29
     ],
     "monthSeries": [
       {
@@ -24120,7 +24179,7 @@
       },
       {
         "month": "2026-12",
-        "count": 12
+        "count": 13
       }
     ],
     "weekSeries": [],
@@ -24143,7 +24202,7 @@
       },
       {
         "rating": 2.5,
-        "count": 36
+        "count": 37
       },
       {
         "rating": 3,
@@ -24194,7 +24253,7 @@
       {
         "decade": 2020,
         "label": "2020s",
-        "count": 196,
+        "count": 197,
         "averageRating": 3
       }
     ],
@@ -24258,6 +24317,16 @@
         "slug": "mr-mrs-smith-2005",
         "views": 2,
         "averageRating": 3.5
+      },
+      {
+        "title": "Mutiny",
+        "year": "2026",
+        "url": "https://letterboxd.com/kunal_unsolved/film/mutiny-2026/",
+        "filmUid": "film:1171689",
+        "lid": "Na66",
+        "slug": "mutiny-2026",
+        "views": 2,
+        "averageRating": 2
       },
       {
         "title": "Normal",
@@ -24379,18 +24448,18 @@
         "slug": "clayface"
       },
       {
-        "n": 308,
+        "n": 309,
         "kind": "latest",
-        "date": "2026-12-18",
-        "title": "Chor Nikal Ke Bhaga 2",
+        "date": "2026-12-20",
+        "title": "Mutiny",
         "year": "2026",
         "rating": 2.5,
-        "url": "https://letterboxd.com/kunal_unsolved/film/chor-nikal-ke-bhaga-2/",
+        "url": "https://letterboxd.com/kunal_unsolved/film/mutiny-2026/1/",
         "reviewed": true,
-        "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/chor-nikal-ke-bhaga-2/",
-        "filmUid": "film:1298382",
-        "lid": "StGs",
-        "slug": "chor-nikal-ke-bhaga-2"
+        "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/mutiny-2026/1/",
+        "filmUid": "film:1171689",
+        "lid": "Na66",
+        "slug": "mutiny-2026"
       }
     ]
   }
