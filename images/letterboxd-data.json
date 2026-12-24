@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-12-23T05:11:01.664Z",
+  "generatedAt": "2026-12-24T05:17:12.593Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -18268,8 +18268,23 @@
     }
   ],
   "onThisDay": {
-    "date": "2026-12-23",
-    "films": []
+    "date": "2026-12-24",
+    "films": [
+      {
+        "date": "2025-12-24",
+        "title": "The Prestige",
+        "year": "2006",
+        "rating": 5,
+        "rewatch": false,
+        "liked": false,
+        "url": "https://letterboxd.com/kunal_unsolved/film/the-prestige/",
+        "reviewed": true,
+        "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/the-prestige/",
+        "filmUid": "film:51147",
+        "lid": "293w",
+        "slug": "the-prestige"
+      }
+    ]
   },
   "recent": [
     {
