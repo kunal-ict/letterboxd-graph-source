@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-12-24T05:17:12.593Z",
+  "generatedAt": "2026-12-25T05:00:24.945Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -18,8 +18,8 @@
     "maxCount": 3
   },
   "stats": {
-    "films": 309,
-    "daysActive": 227,
+    "films": 310,
+    "daysActive": 228,
     "streak": 21,
     "streakFilms": 34,
     "rewatches": 28,
@@ -12347,10 +12347,24 @@
       "date": "2026-12-24",
       "week": 103,
       "weekday": 4,
-      "count": 0,
-      "ratingAvg": null,
-      "films": [],
-      "level": 0,
+      "count": 1,
+      "ratingAvg": 2.5,
+      "films": [
+        {
+          "title": "Darlings",
+          "year": "2022",
+          "rating": 2.5,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/kunal_unsolved/film/darlings-2022/",
+          "reviewed": true,
+          "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/darlings-2022/",
+          "filmUid": "film:719095",
+          "lid": "uaH4",
+          "slug": "darlings-2022"
+        }
+      ],
+      "level": 2,
       "inRange": true,
       "url": "https://letterboxd.com/kunal_unsolved/diary/films/for/2026/12/24/"
     },
@@ -18265,28 +18279,63 @@
         }
       ],
       "url": "https://letterboxd.com/kunal_unsolved/diary/films/for/2026/12/20/"
+    },
+    {
+      "date": "2026-12-24",
+      "count": 1,
+      "ratingAvg": 2.5,
+      "films": [
+        {
+          "title": "Darlings",
+          "year": "2022",
+          "rating": 2.5,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/kunal_unsolved/film/darlings-2022/",
+          "reviewed": true,
+          "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/darlings-2022/",
+          "filmUid": "film:719095",
+          "lid": "uaH4",
+          "slug": "darlings-2022"
+        }
+      ],
+      "url": "https://letterboxd.com/kunal_unsolved/diary/films/for/2026/12/24/"
     }
   ],
   "onThisDay": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "films": [
       {
-        "date": "2025-12-24",
-        "title": "The Prestige",
-        "year": "2006",
-        "rating": 5,
+        "date": "2025-12-25",
+        "title": "Wake Up Dead Man",
+        "year": "2025",
+        "rating": 4,
         "rewatch": false,
         "liked": false,
-        "url": "https://letterboxd.com/kunal_unsolved/film/the-prestige/",
+        "url": "https://letterboxd.com/kunal_unsolved/film/wake-up-dead-man/",
         "reviewed": true,
-        "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/the-prestige/",
-        "filmUid": "film:51147",
-        "lid": "293w",
-        "slug": "the-prestige"
+        "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/wake-up-dead-man/",
+        "filmUid": "film:729113",
+        "lid": "uAKS",
+        "slug": "wake-up-dead-man"
       }
     ]
   },
   "recent": [
+    {
+      "date": "2026-12-24",
+      "title": "Darlings",
+      "year": "2022",
+      "rating": 2.5,
+      "rewatch": false,
+      "liked": false,
+      "url": "https://letterboxd.com/kunal_unsolved/film/darlings-2022/",
+      "reviewed": true,
+      "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/darlings-2022/",
+      "filmUid": "film:719095",
+      "lid": "uaH4",
+      "slug": "darlings-2022"
+    },
     {
       "date": "2026-12-20",
       "title": "Mutiny",
@@ -18496,23 +18545,23 @@
       "filmUid": "film:122722",
       "lid": "59fS",
       "slug": "special-26"
-    },
-    {
-      "date": "2026-11-28",
-      "title": "Deadpool & Wolverine",
-      "year": "2024",
-      "rating": 3.5,
-      "rewatch": true,
-      "liked": false,
-      "url": "https://letterboxd.com/kunal_unsolved/film/deadpool-wolverine/",
-      "reviewed": true,
-      "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/deadpool-wolverine/",
-      "filmUid": "film:462870",
-      "lid": "jq8s",
-      "slug": "deadpool-wolverine"
     }
   ],
   "diary": [
+    {
+      "date": "2026-12-24",
+      "title": "Darlings",
+      "year": "2022",
+      "rating": 2.5,
+      "rewatch": false,
+      "liked": false,
+      "url": "https://letterboxd.com/kunal_unsolved/film/darlings-2022/",
+      "reviewed": true,
+      "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/darlings-2022/",
+      "filmUid": "film:719095",
+      "lid": "uaH4",
+      "slug": "darlings-2022"
+    },
     {
       "date": "2026-12-20",
       "title": "Mutiny",
@@ -23328,33 +23377,33 @@
     "2026": {
       "scope": "year",
       "films": null,
-      "entries": 287,
-      "distinctFilms": 276,
+      "entries": 288,
+      "distinctFilms": 277,
       "firstEntry": "2026-01-03",
-      "lastEntry": "2026-12-20",
-      "spanDays": 352,
-      "daysActive": 207,
+      "lastEntry": "2026-12-24",
+      "spanDays": 356,
+      "daysActive": 208,
       "multiFilmDays": 66,
       "rewatches": 27,
       "liked": 0,
-      "rated": 286,
+      "rated": 287,
       "releaseBreakdown": {
         "sameYear": 69,
-        "older": 218,
+        "older": 219,
         "other": 0
       },
       "watchBreakdown": {
-        "firstWatches": 260,
+        "firstWatches": 261,
         "rewatches": 27
       },
       "reviewBreakdown": {
-        "reviewed": 233,
+        "reviewed": 234,
         "notReviewed": 54
       },
       "averageRating": 3.1,
-      "perDay": 0.82,
+      "perDay": 0.81,
       "perWeek": 5.7,
-      "perMonth": 24.8,
+      "perMonth": 24.6,
       "streak": {
         "length": 21,
         "startDate": "2026-01-20",
@@ -23373,8 +23422,8 @@
       "perYear": [
         {
           "year": 2026,
-          "films": 287,
-          "days": 207
+          "films": 288,
+          "days": 208
         }
       ],
       "perWeekday": [
@@ -23382,7 +23431,7 @@
         33,
         34,
         33,
-        50,
+        51,
         44,
         46
       ],
@@ -23398,7 +23447,7 @@
         28,
         24,
         23,
-        13
+        14
       ],
       "monthSeries": [
         {
@@ -23447,7 +23496,7 @@
         },
         {
           "month": "2026-12",
-          "count": 13
+          "count": 14
         }
       ],
       "weekSeries": [
@@ -23761,7 +23810,7 @@
           "week": 52,
           "start": "2026-12-21",
           "end": "2026-12-27",
-          "count": 0
+          "count": 1
         },
         {
           "week": 53,
@@ -23789,7 +23838,7 @@
         },
         {
           "rating": 2.5,
-          "count": 35
+          "count": 36
         },
         {
           "rating": 3,
@@ -23840,7 +23889,7 @@
         {
           "decade": 2020,
           "label": "2020s",
-          "count": 183,
+          "count": 184,
           "averageRating": 3
         }
       ],
@@ -24043,52 +24092,52 @@
           "slug": "the-family-plan-2"
         },
         {
-          "n": 287,
+          "n": 288,
           "kind": "latest",
-          "date": "2026-12-20",
-          "title": "Mutiny",
-          "year": "2026",
+          "date": "2026-12-24",
+          "title": "Darlings",
+          "year": "2022",
           "rating": 2.5,
-          "url": "https://letterboxd.com/kunal_unsolved/film/mutiny-2026/1/",
+          "url": "https://letterboxd.com/kunal_unsolved/film/darlings-2022/",
           "reviewed": true,
-          "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/mutiny-2026/1/",
-          "filmUid": "film:1171689",
-          "lid": "Na66",
-          "slug": "mutiny-2026"
+          "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/darlings-2022/",
+          "filmUid": "film:719095",
+          "lid": "uaH4",
+          "slug": "darlings-2022"
         }
       ]
     }
   },
   "allTime": {
     "scope": "all",
-    "films": 416,
-    "entries": 309,
-    "distinctFilms": 296,
+    "films": 417,
+    "entries": 310,
+    "distinctFilms": 297,
     "firstEntry": "2025-11-07",
-    "lastEntry": "2026-12-20",
-    "spanDays": 409,
-    "daysActive": 227,
+    "lastEntry": "2026-12-24",
+    "spanDays": 413,
+    "daysActive": 228,
     "multiFilmDays": 68,
     "rewatches": 28,
     "liked": 0,
-    "rated": 308,
+    "rated": 309,
     "releaseBreakdown": {
       "sameYear": 73,
-      "older": 236,
+      "older": 237,
       "other": 0
     },
     "watchBreakdown": {
-      "firstWatches": 281,
+      "firstWatches": 282,
       "rewatches": 28
     },
     "reviewBreakdown": {
-      "reviewed": 245,
+      "reviewed": 246,
       "notReviewed": 64
     },
     "averageRating": 3.1,
-    "perDay": 0.76,
+    "perDay": 0.75,
     "perWeek": 5.3,
-    "perMonth": 23,
+    "perMonth": 22.8,
     "streak": {
       "length": 21,
       "startDate": "2026-01-20",
@@ -24112,8 +24161,8 @@
       },
       {
         "year": 2026,
-        "films": 287,
-        "days": 207
+        "films": 288,
+        "days": 208
       }
     ],
     "perWeekday": [
@@ -24121,7 +24170,7 @@
       37,
       34,
       36,
-      53,
+      54,
       48,
       50
     ],
@@ -24137,7 +24186,7 @@
       28,
       24,
       29,
-      29
+      30
     ],
     "monthSeries": [
       {
@@ -24194,7 +24243,7 @@
       },
       {
         "month": "2026-12",
-        "count": 13
+        "count": 14
       }
     ],
     "weekSeries": [],
@@ -24217,7 +24266,7 @@
       },
       {
         "rating": 2.5,
-        "count": 37
+        "count": 38
       },
       {
         "rating": 3,
@@ -24268,7 +24317,7 @@
       {
         "decade": 2020,
         "label": "2020s",
-        "count": 197,
+        "count": 198,
         "averageRating": 3
       }
     ],
@@ -24463,18 +24512,18 @@
         "slug": "clayface"
       },
       {
-        "n": 309,
+        "n": 310,
         "kind": "latest",
-        "date": "2026-12-20",
-        "title": "Mutiny",
-        "year": "2026",
+        "date": "2026-12-24",
+        "title": "Darlings",
+        "year": "2022",
         "rating": 2.5,
-        "url": "https://letterboxd.com/kunal_unsolved/film/mutiny-2026/1/",
+        "url": "https://letterboxd.com/kunal_unsolved/film/darlings-2022/",
         "reviewed": true,
-        "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/mutiny-2026/1/",
-        "filmUid": "film:1171689",
-        "lid": "Na66",
-        "slug": "mutiny-2026"
+        "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/darlings-2022/",
+        "filmUid": "film:719095",
+        "lid": "uaH4",
+        "slug": "darlings-2022"
       }
     ]
   }
