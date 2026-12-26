@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-12-25T05:00:24.945Z",
+  "generatedAt": "2026-12-26T04:58:37.497Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -18,8 +18,8 @@
     "maxCount": 3
   },
   "stats": {
-    "films": 310,
-    "daysActive": 228,
+    "films": 311,
+    "daysActive": 229,
     "streak": 21,
     "streakFilms": 34,
     "rewatches": 28,
@@ -12372,10 +12372,24 @@
       "date": "2026-12-25",
       "week": 103,
       "weekday": 5,
-      "count": 0,
-      "ratingAvg": null,
-      "films": [],
-      "level": 0,
+      "count": 1,
+      "ratingAvg": 2,
+      "films": [
+        {
+          "title": "King",
+          "year": "2026",
+          "rating": 2,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/kunal_unsolved/film/king-2026/",
+          "reviewed": true,
+          "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/king-2026/",
+          "filmUid": "film:1031909",
+          "lid": "HisW",
+          "slug": "king-2026"
+        }
+      ],
+      "level": 2,
       "inRange": true,
       "url": "https://letterboxd.com/kunal_unsolved/diary/films/for/2026/12/25/"
     },
@@ -18300,28 +18314,63 @@
         }
       ],
       "url": "https://letterboxd.com/kunal_unsolved/diary/films/for/2026/12/24/"
+    },
+    {
+      "date": "2026-12-25",
+      "count": 1,
+      "ratingAvg": 2,
+      "films": [
+        {
+          "title": "King",
+          "year": "2026",
+          "rating": 2,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/kunal_unsolved/film/king-2026/",
+          "reviewed": true,
+          "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/king-2026/",
+          "filmUid": "film:1031909",
+          "lid": "HisW",
+          "slug": "king-2026"
+        }
+      ],
+      "url": "https://letterboxd.com/kunal_unsolved/diary/films/for/2026/12/25/"
     }
   ],
   "onThisDay": {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "films": [
       {
-        "date": "2025-12-25",
-        "title": "Wake Up Dead Man",
-        "year": "2025",
+        "date": "2025-12-26",
+        "title": "10 Cloverfield Lane",
+        "year": "2016",
         "rating": 4,
         "rewatch": false,
         "liked": false,
-        "url": "https://letterboxd.com/kunal_unsolved/film/wake-up-dead-man/",
+        "url": "https://letterboxd.com/kunal_unsolved/film/10-cloverfield-lane/",
         "reviewed": true,
-        "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/wake-up-dead-man/",
-        "filmUid": "film:729113",
-        "lid": "uAKS",
-        "slug": "wake-up-dead-man"
+        "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/10-cloverfield-lane/",
+        "filmUid": "film:261891",
+        "lid": "aZiu",
+        "slug": "10-cloverfield-lane"
       }
     ]
   },
   "recent": [
+    {
+      "date": "2026-12-25",
+      "title": "King",
+      "year": "2026",
+      "rating": 2,
+      "rewatch": false,
+      "liked": false,
+      "url": "https://letterboxd.com/kunal_unsolved/film/king-2026/",
+      "reviewed": true,
+      "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/king-2026/",
+      "filmUid": "film:1031909",
+      "lid": "HisW",
+      "slug": "king-2026"
+    },
     {
       "date": "2026-12-24",
       "title": "Darlings",
@@ -18531,23 +18580,23 @@
       "filmUid": "film:1136762",
       "lid": "LHeI",
       "slug": "sikandar-ka-muqaddar"
-    },
-    {
-      "date": "2026-11-29",
-      "title": "Special 26",
-      "year": "2013",
-      "rating": 4,
-      "rewatch": false,
-      "liked": false,
-      "url": "https://letterboxd.com/kunal_unsolved/film/special-26/",
-      "reviewed": true,
-      "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/special-26/",
-      "filmUid": "film:122722",
-      "lid": "59fS",
-      "slug": "special-26"
     }
   ],
   "diary": [
+    {
+      "date": "2026-12-25",
+      "title": "King",
+      "year": "2026",
+      "rating": 2,
+      "rewatch": false,
+      "liked": false,
+      "url": "https://letterboxd.com/kunal_unsolved/film/king-2026/",
+      "reviewed": true,
+      "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/king-2026/",
+      "filmUid": "film:1031909",
+      "lid": "HisW",
+      "slug": "king-2026"
+    },
     {
       "date": "2026-12-24",
       "title": "Darlings",
@@ -23377,27 +23426,27 @@
     "2026": {
       "scope": "year",
       "films": null,
-      "entries": 288,
-      "distinctFilms": 277,
+      "entries": 289,
+      "distinctFilms": 278,
       "firstEntry": "2026-01-03",
-      "lastEntry": "2026-12-24",
-      "spanDays": 356,
-      "daysActive": 208,
+      "lastEntry": "2026-12-25",
+      "spanDays": 357,
+      "daysActive": 209,
       "multiFilmDays": 66,
       "rewatches": 27,
       "liked": 0,
-      "rated": 287,
+      "rated": 288,
       "releaseBreakdown": {
-        "sameYear": 69,
+        "sameYear": 70,
         "older": 219,
         "other": 0
       },
       "watchBreakdown": {
-        "firstWatches": 261,
+        "firstWatches": 262,
         "rewatches": 27
       },
       "reviewBreakdown": {
-        "reviewed": 234,
+        "reviewed": 235,
         "notReviewed": 54
       },
       "averageRating": 3.1,
@@ -23422,8 +23471,8 @@
       "perYear": [
         {
           "year": 2026,
-          "films": 288,
-          "days": 208
+          "films": 289,
+          "days": 209
         }
       ],
       "perWeekday": [
@@ -23432,7 +23481,7 @@
         34,
         33,
         51,
-        44,
+        45,
         46
       ],
       "perMonthOfYear": [
@@ -23447,7 +23496,7 @@
         28,
         24,
         23,
-        14
+        15
       ],
       "monthSeries": [
         {
@@ -23496,7 +23545,7 @@
         },
         {
           "month": "2026-12",
-          "count": 14
+          "count": 15
         }
       ],
       "weekSeries": [
@@ -23810,7 +23859,7 @@
           "week": 52,
           "start": "2026-12-21",
           "end": "2026-12-27",
-          "count": 1
+          "count": 2
         },
         {
           "week": 53,
@@ -23834,7 +23883,7 @@
         },
         {
           "rating": 2,
-          "count": 25
+          "count": 26
         },
         {
           "rating": 2.5,
@@ -23889,7 +23938,7 @@
         {
           "decade": 2020,
           "label": "2020s",
-          "count": 184,
+          "count": 185,
           "averageRating": 3
         }
       ],
@@ -24092,52 +24141,52 @@
           "slug": "the-family-plan-2"
         },
         {
-          "n": 288,
+          "n": 289,
           "kind": "latest",
-          "date": "2026-12-24",
-          "title": "Darlings",
-          "year": "2022",
-          "rating": 2.5,
-          "url": "https://letterboxd.com/kunal_unsolved/film/darlings-2022/",
+          "date": "2026-12-25",
+          "title": "King",
+          "year": "2026",
+          "rating": 2,
+          "url": "https://letterboxd.com/kunal_unsolved/film/king-2026/",
           "reviewed": true,
-          "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/darlings-2022/",
-          "filmUid": "film:719095",
-          "lid": "uaH4",
-          "slug": "darlings-2022"
+          "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/king-2026/",
+          "filmUid": "film:1031909",
+          "lid": "HisW",
+          "slug": "king-2026"
         }
       ]
     }
   },
   "allTime": {
     "scope": "all",
-    "films": 417,
-    "entries": 310,
-    "distinctFilms": 297,
+    "films": 418,
+    "entries": 311,
+    "distinctFilms": 298,
     "firstEntry": "2025-11-07",
-    "lastEntry": "2026-12-24",
-    "spanDays": 413,
-    "daysActive": 228,
+    "lastEntry": "2026-12-25",
+    "spanDays": 414,
+    "daysActive": 229,
     "multiFilmDays": 68,
     "rewatches": 28,
     "liked": 0,
-    "rated": 309,
+    "rated": 310,
     "releaseBreakdown": {
-      "sameYear": 73,
+      "sameYear": 74,
       "older": 237,
       "other": 0
     },
     "watchBreakdown": {
-      "firstWatches": 282,
+      "firstWatches": 283,
       "rewatches": 28
     },
     "reviewBreakdown": {
-      "reviewed": 246,
+      "reviewed": 247,
       "notReviewed": 64
     },
     "averageRating": 3.1,
     "perDay": 0.75,
     "perWeek": 5.3,
-    "perMonth": 22.8,
+    "perMonth": 22.9,
     "streak": {
       "length": 21,
       "startDate": "2026-01-20",
@@ -24161,8 +24210,8 @@
       },
       {
         "year": 2026,
-        "films": 288,
-        "days": 208
+        "films": 289,
+        "days": 209
       }
     ],
     "perWeekday": [
@@ -24171,7 +24220,7 @@
       34,
       36,
       54,
-      48,
+      49,
       50
     ],
     "perMonthOfYear": [
@@ -24186,7 +24235,7 @@
       28,
       24,
       29,
-      30
+      31
     ],
     "monthSeries": [
       {
@@ -24243,7 +24292,7 @@
       },
       {
         "month": "2026-12",
-        "count": 14
+        "count": 15
       }
     ],
     "weekSeries": [],
@@ -24262,7 +24311,7 @@
       },
       {
         "rating": 2,
-        "count": 26
+        "count": 27
       },
       {
         "rating": 2.5,
@@ -24317,7 +24366,7 @@
       {
         "decade": 2020,
         "label": "2020s",
-        "count": 198,
+        "count": 199,
         "averageRating": 3
       }
     ],
@@ -24512,18 +24561,18 @@
         "slug": "clayface"
       },
       {
-        "n": 310,
+        "n": 311,
         "kind": "latest",
-        "date": "2026-12-24",
-        "title": "Darlings",
-        "year": "2022",
-        "rating": 2.5,
-        "url": "https://letterboxd.com/kunal_unsolved/film/darlings-2022/",
+        "date": "2026-12-25",
+        "title": "King",
+        "year": "2026",
+        "rating": 2,
+        "url": "https://letterboxd.com/kunal_unsolved/film/king-2026/",
         "reviewed": true,
-        "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/darlings-2022/",
-        "filmUid": "film:719095",
-        "lid": "uaH4",
-        "slug": "darlings-2022"
+        "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/king-2026/",
+        "filmUid": "film:1031909",
+        "lid": "HisW",
+        "slug": "king-2026"
       }
     ]
   }
