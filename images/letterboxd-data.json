@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-12-26T04:58:37.497Z",
+  "generatedAt": "2026-12-27T04:47:45.830Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -18338,21 +18338,21 @@
     }
   ],
   "onThisDay": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "films": [
       {
-        "date": "2025-12-26",
-        "title": "10 Cloverfield Lane",
-        "year": "2016",
+        "date": "2025-12-27",
+        "title": "Escape from Pretoria",
+        "year": "2020",
         "rating": 4,
         "rewatch": false,
         "liked": false,
-        "url": "https://letterboxd.com/kunal_unsolved/film/10-cloverfield-lane/",
-        "reviewed": true,
-        "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/10-cloverfield-lane/",
-        "filmUid": "film:261891",
-        "lid": "aZiu",
-        "slug": "10-cloverfield-lane"
+        "url": "https://letterboxd.com/kunal_unsolved/film/escape-from-pretoria/",
+        "reviewed": false,
+        "reviewUrl": null,
+        "filmUid": "film:432465",
+        "lid": "i92q",
+        "slug": "escape-from-pretoria"
       }
     ]
   },
