@@ -522,6 +522,12 @@
       "runtime": 152,
       "averageRating": 3.02,
       "fetchedAt": "2026-12-18T04:25:24.058Z"
+    },
+    "https://letterboxd.com/film/another-earth/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/7/1/1/10711-another-earth-0-600-0-900-crop.jpg?v=1986e29689",
+      "runtime": 92,
+      "averageRating": 3.48,
+      "fetchedAt": "2026-12-28T05:14:13.424Z"
     }
   }
 }

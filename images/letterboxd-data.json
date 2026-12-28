@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-12-27T04:47:45.830Z",
+  "generatedAt": "2026-12-28T05:14:11.919Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -18,8 +18,8 @@
     "maxCount": 3
   },
   "stats": {
-    "films": 311,
-    "daysActive": 229,
+    "films": 313,
+    "daysActive": 230,
     "streak": 21,
     "streakFilms": 34,
     "rewatches": 28,
@@ -12408,10 +12408,37 @@
       "date": "2026-12-27",
       "week": 104,
       "weekday": 0,
-      "count": 0,
-      "ratingAvg": null,
-      "films": [],
-      "level": 0,
+      "count": 2,
+      "ratingAvg": 2,
+      "films": [
+        {
+          "title": "Kuttey",
+          "year": "2023",
+          "rating": 0.5,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/kunal_unsolved/film/kuttey/",
+          "reviewed": true,
+          "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/kuttey/",
+          "filmUid": "film:778791",
+          "lid": "wFZs",
+          "slug": "kuttey"
+        },
+        {
+          "title": "Another Earth",
+          "year": "2011",
+          "rating": 3.5,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/kunal_unsolved/film/another-earth/",
+          "reviewed": true,
+          "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/another-earth/",
+          "filmUid": "film:10711",
+          "lid": "rRA",
+          "slug": "another-earth"
+        }
+      ],
+      "level": 3,
       "inRange": true,
       "url": "https://letterboxd.com/kunal_unsolved/diary/films/for/2026/12/27/"
     },
@@ -18335,28 +18362,104 @@
         }
       ],
       "url": "https://letterboxd.com/kunal_unsolved/diary/films/for/2026/12/25/"
+    },
+    {
+      "date": "2026-12-27",
+      "count": 2,
+      "ratingAvg": 2,
+      "films": [
+        {
+          "title": "Kuttey",
+          "year": "2023",
+          "rating": 0.5,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/kunal_unsolved/film/kuttey/",
+          "reviewed": true,
+          "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/kuttey/",
+          "filmUid": "film:778791",
+          "lid": "wFZs",
+          "slug": "kuttey"
+        },
+        {
+          "title": "Another Earth",
+          "year": "2011",
+          "rating": 3.5,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/kunal_unsolved/film/another-earth/",
+          "reviewed": true,
+          "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/another-earth/",
+          "filmUid": "film:10711",
+          "lid": "rRA",
+          "slug": "another-earth"
+        }
+      ],
+      "url": "https://letterboxd.com/kunal_unsolved/diary/films/for/2026/12/27/"
     }
   ],
   "onThisDay": {
-    "date": "2026-12-27",
+    "date": "2026-12-28",
     "films": [
       {
-        "date": "2025-12-27",
-        "title": "Escape from Pretoria",
+        "date": "2025-12-28",
+        "title": "Fractured",
+        "year": "2019",
+        "rating": 5,
+        "rewatch": false,
+        "liked": false,
+        "url": "https://letterboxd.com/kunal_unsolved/film/fractured-2019/",
+        "reviewed": true,
+        "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/fractured-2019/",
+        "filmUid": "film:496552",
+        "lid": "kPL2",
+        "slug": "fractured-2019"
+      },
+      {
+        "date": "2025-12-28",
+        "title": "Run",
         "year": "2020",
         "rating": 4,
         "rewatch": false,
         "liked": false,
-        "url": "https://letterboxd.com/kunal_unsolved/film/escape-from-pretoria/",
-        "reviewed": false,
-        "reviewUrl": null,
-        "filmUid": "film:432465",
-        "lid": "i92q",
-        "slug": "escape-from-pretoria"
+        "url": "https://letterboxd.com/kunal_unsolved/film/run-2020/",
+        "reviewed": true,
+        "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/run-2020/",
+        "filmUid": "film:475032",
+        "lid": "jVM4",
+        "slug": "run-2020"
       }
     ]
   },
   "recent": [
+    {
+      "date": "2026-12-27",
+      "title": "Kuttey",
+      "year": "2023",
+      "rating": 0.5,
+      "rewatch": false,
+      "liked": false,
+      "url": "https://letterboxd.com/kunal_unsolved/film/kuttey/",
+      "reviewed": true,
+      "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/kuttey/",
+      "filmUid": "film:778791",
+      "lid": "wFZs",
+      "slug": "kuttey"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "Another Earth",
+      "year": "2011",
+      "rating": 3.5,
+      "rewatch": false,
+      "liked": false,
+      "url": "https://letterboxd.com/kunal_unsolved/film/another-earth/",
+      "reviewed": true,
+      "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/another-earth/",
+      "filmUid": "film:10711",
+      "lid": "rRA",
+      "slug": "another-earth"
+    },
     {
       "date": "2026-12-25",
       "title": "King",
@@ -18552,37 +18655,37 @@
       "filmUid": "film:1025222",
       "lid": "H14o",
       "slug": "the-man-with-the-bag"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "Vadh",
-      "year": "2022",
-      "rating": 3,
-      "rewatch": true,
-      "liked": false,
-      "url": "https://letterboxd.com/kunal_unsolved/film/vadh-2022/1/",
-      "reviewed": false,
-      "reviewUrl": null,
-      "filmUid": "film:944395",
-      "lid": "DCNM",
-      "slug": "vadh-2022"
-    },
-    {
-      "date": "2026-11-30",
-      "title": "Sikandar Ka Muqaddar",
-      "year": "2024",
-      "rating": 3,
-      "rewatch": false,
-      "liked": false,
-      "url": "https://letterboxd.com/kunal_unsolved/film/sikandar-ka-muqaddar/",
-      "reviewed": true,
-      "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/sikandar-ka-muqaddar/",
-      "filmUid": "film:1136762",
-      "lid": "LHeI",
-      "slug": "sikandar-ka-muqaddar"
     }
   ],
   "diary": [
+    {
+      "date": "2026-12-27",
+      "title": "Kuttey",
+      "year": "2023",
+      "rating": 0.5,
+      "rewatch": false,
+      "liked": false,
+      "url": "https://letterboxd.com/kunal_unsolved/film/kuttey/",
+      "reviewed": true,
+      "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/kuttey/",
+      "filmUid": "film:778791",
+      "lid": "wFZs",
+      "slug": "kuttey"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "Another Earth",
+      "year": "2011",
+      "rating": 3.5,
+      "rewatch": false,
+      "liked": false,
+      "url": "https://letterboxd.com/kunal_unsolved/film/another-earth/",
+      "reviewed": true,
+      "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/another-earth/",
+      "filmUid": "film:10711",
+      "lid": "rRA",
+      "slug": "another-earth"
+    },
     {
       "date": "2026-12-25",
       "title": "King",
@@ -23426,33 +23529,33 @@
     "2026": {
       "scope": "year",
       "films": null,
-      "entries": 289,
-      "distinctFilms": 278,
+      "entries": 291,
+      "distinctFilms": 280,
       "firstEntry": "2026-01-03",
-      "lastEntry": "2026-12-25",
-      "spanDays": 357,
-      "daysActive": 209,
-      "multiFilmDays": 66,
+      "lastEntry": "2026-12-27",
+      "spanDays": 359,
+      "daysActive": 210,
+      "multiFilmDays": 67,
       "rewatches": 27,
       "liked": 0,
-      "rated": 288,
+      "rated": 290,
       "releaseBreakdown": {
         "sameYear": 70,
-        "older": 219,
+        "older": 221,
         "other": 0
       },
       "watchBreakdown": {
-        "firstWatches": 262,
+        "firstWatches": 264,
         "rewatches": 27
       },
       "reviewBreakdown": {
-        "reviewed": 235,
+        "reviewed": 237,
         "notReviewed": 54
       },
       "averageRating": 3.1,
       "perDay": 0.81,
       "perWeek": 5.7,
-      "perMonth": 24.6,
+      "perMonth": 24.7,
       "streak": {
         "length": 21,
         "startDate": "2026-01-20",
@@ -23471,12 +23574,12 @@
       "perYear": [
         {
           "year": 2026,
-          "films": 289,
-          "days": 209
+          "films": 291,
+          "days": 210
         }
       ],
       "perWeekday": [
-        47,
+        49,
         33,
         34,
         33,
@@ -23496,7 +23599,7 @@
         28,
         24,
         23,
-        15
+        17
       ],
       "monthSeries": [
         {
@@ -23545,7 +23648,7 @@
         },
         {
           "month": "2026-12",
-          "count": 15
+          "count": 17
         }
       ],
       "weekSeries": [
@@ -23859,7 +23962,7 @@
           "week": 52,
           "start": "2026-12-21",
           "end": "2026-12-27",
-          "count": 2
+          "count": 4
         },
         {
           "week": 53,
@@ -23871,7 +23974,7 @@
       "ratings": [
         {
           "rating": 0.5,
-          "count": 6
+          "count": 7
         },
         {
           "rating": 1,
@@ -23895,7 +23998,7 @@
         },
         {
           "rating": 3.5,
-          "count": 44
+          "count": 45
         },
         {
           "rating": 4,
@@ -23932,13 +24035,13 @@
         {
           "decade": 2010,
           "label": "2010s",
-          "count": 74,
+          "count": 75,
           "averageRating": 3
         },
         {
           "decade": 2020,
           "label": "2020s",
-          "count": 185,
+          "count": 186,
           "averageRating": 3
         }
       ],
@@ -24141,46 +24244,46 @@
           "slug": "the-family-plan-2"
         },
         {
-          "n": 289,
+          "n": 291,
           "kind": "latest",
-          "date": "2026-12-25",
-          "title": "King",
-          "year": "2026",
-          "rating": 2,
-          "url": "https://letterboxd.com/kunal_unsolved/film/king-2026/",
+          "date": "2026-12-27",
+          "title": "Another Earth",
+          "year": "2011",
+          "rating": 3.5,
+          "url": "https://letterboxd.com/kunal_unsolved/film/another-earth/",
           "reviewed": true,
-          "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/king-2026/",
-          "filmUid": "film:1031909",
-          "lid": "HisW",
-          "slug": "king-2026"
+          "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/another-earth/",
+          "filmUid": "film:10711",
+          "lid": "rRA",
+          "slug": "another-earth"
         }
       ]
     }
   },
   "allTime": {
     "scope": "all",
-    "films": 418,
-    "entries": 311,
-    "distinctFilms": 298,
+    "films": 420,
+    "entries": 313,
+    "distinctFilms": 300,
     "firstEntry": "2025-11-07",
-    "lastEntry": "2026-12-25",
-    "spanDays": 414,
-    "daysActive": 229,
-    "multiFilmDays": 68,
+    "lastEntry": "2026-12-27",
+    "spanDays": 416,
+    "daysActive": 230,
+    "multiFilmDays": 69,
     "rewatches": 28,
     "liked": 0,
-    "rated": 310,
+    "rated": 312,
     "releaseBreakdown": {
       "sameYear": 74,
-      "older": 237,
+      "older": 239,
       "other": 0
     },
     "watchBreakdown": {
-      "firstWatches": 283,
+      "firstWatches": 285,
       "rewatches": 28
     },
     "reviewBreakdown": {
-      "reviewed": 247,
+      "reviewed": 249,
       "notReviewed": 64
     },
     "averageRating": 3.1,
@@ -24210,12 +24313,12 @@
       },
       {
         "year": 2026,
-        "films": 289,
-        "days": 209
+        "films": 291,
+        "days": 210
       }
     ],
     "perWeekday": [
-      51,
+      53,
       37,
       34,
       36,
@@ -24235,7 +24338,7 @@
       28,
       24,
       29,
-      31
+      33
     ],
     "monthSeries": [
       {
@@ -24292,14 +24395,14 @@
       },
       {
         "month": "2026-12",
-        "count": 15
+        "count": 17
       }
     ],
     "weekSeries": [],
     "ratings": [
       {
         "rating": 0.5,
-        "count": 6
+        "count": 7
       },
       {
         "rating": 1,
@@ -24323,7 +24426,7 @@
       },
       {
         "rating": 3.5,
-        "count": 47
+        "count": 48
       },
       {
         "rating": 4,
@@ -24360,13 +24463,13 @@
       {
         "decade": 2010,
         "label": "2010s",
-        "count": 79,
+        "count": 80,
         "averageRating": 3
       },
       {
         "decade": 2020,
         "label": "2020s",
-        "count": 199,
+        "count": 200,
         "averageRating": 3
       }
     ],
@@ -24561,18 +24664,18 @@
         "slug": "clayface"
       },
       {
-        "n": 311,
+        "n": 313,
         "kind": "latest",
-        "date": "2026-12-25",
-        "title": "King",
-        "year": "2026",
-        "rating": 2,
-        "url": "https://letterboxd.com/kunal_unsolved/film/king-2026/",
+        "date": "2026-12-27",
+        "title": "Another Earth",
+        "year": "2011",
+        "rating": 3.5,
+        "url": "https://letterboxd.com/kunal_unsolved/film/another-earth/",
         "reviewed": true,
-        "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/king-2026/",
-        "filmUid": "film:1031909",
-        "lid": "HisW",
-        "slug": "king-2026"
+        "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/another-earth/",
+        "filmUid": "film:10711",
+        "lid": "rRA",
+        "slug": "another-earth"
       }
     ]
   }
