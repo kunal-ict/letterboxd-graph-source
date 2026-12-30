@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-12-29T06:20:04.815Z",
+  "generatedAt": "2026-12-30T05:26:14.736Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -18,8 +18,8 @@
     "maxCount": 3
   },
   "stats": {
-    "films": 313,
-    "daysActive": 230,
+    "films": 314,
+    "daysActive": 231,
     "streak": 21,
     "streakFilms": 34,
     "rewatches": 28,
@@ -12457,10 +12457,24 @@
       "date": "2026-12-29",
       "week": 104,
       "weekday": 2,
-      "count": 0,
-      "ratingAvg": null,
-      "films": [],
-      "level": 0,
+      "count": 1,
+      "ratingAvg": 4,
+      "films": [
+        {
+          "title": "Proxies",
+          "year": "2026",
+          "rating": 4,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/kunal_unsolved/film/proxies-2026/",
+          "reviewed": true,
+          "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/proxies-2026/",
+          "filmUid": "film:1491285",
+          "lid": "10zvQ",
+          "slug": "proxies-2026"
+        }
+      ],
+      "level": 2,
       "inRange": true,
       "url": "https://letterboxd.com/kunal_unsolved/diary/films/for/2026/12/29/"
     },
@@ -18396,28 +18410,48 @@
         }
       ],
       "url": "https://letterboxd.com/kunal_unsolved/diary/films/for/2026/12/27/"
+    },
+    {
+      "date": "2026-12-29",
+      "count": 1,
+      "ratingAvg": 4,
+      "films": [
+        {
+          "title": "Proxies",
+          "year": "2026",
+          "rating": 4,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/kunal_unsolved/film/proxies-2026/",
+          "reviewed": true,
+          "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/proxies-2026/",
+          "filmUid": "film:1491285",
+          "lid": "10zvQ",
+          "slug": "proxies-2026"
+        }
+      ],
+      "url": "https://letterboxd.com/kunal_unsolved/diary/films/for/2026/12/29/"
     }
   ],
   "onThisDay": {
-    "date": "2026-12-29",
-    "films": [
-      {
-        "date": "2025-12-29",
-        "title": "Knives Out",
-        "year": "2019",
-        "rating": 4,
-        "rewatch": false,
-        "liked": false,
-        "url": "https://letterboxd.com/kunal_unsolved/film/knives-out-2019/",
-        "reviewed": false,
-        "reviewUrl": null,
-        "filmUid": "film:475370",
-        "lid": "jWEA",
-        "slug": "knives-out-2019"
-      }
-    ]
+    "date": "2026-12-30",
+    "films": []
   },
   "recent": [
+    {
+      "date": "2026-12-29",
+      "title": "Proxies",
+      "year": "2026",
+      "rating": 4,
+      "rewatch": false,
+      "liked": false,
+      "url": "https://letterboxd.com/kunal_unsolved/film/proxies-2026/",
+      "reviewed": true,
+      "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/proxies-2026/",
+      "filmUid": "film:1491285",
+      "lid": "10zvQ",
+      "slug": "proxies-2026"
+    },
     {
       "date": "2026-12-27",
       "title": "Kuttey",
@@ -18627,23 +18661,23 @@
       "filmUid": "film:569359",
       "lid": "nTa6",
       "slug": "good-newwz"
-    },
-    {
-      "date": "2026-12-03",
-      "title": "The Man with the Bag",
-      "year": "2026",
-      "rating": 1,
-      "rewatch": false,
-      "liked": false,
-      "url": "https://letterboxd.com/kunal_unsolved/film/the-man-with-the-bag/",
-      "reviewed": true,
-      "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/the-man-with-the-bag/",
-      "filmUid": "film:1025222",
-      "lid": "H14o",
-      "slug": "the-man-with-the-bag"
     }
   ],
   "diary": [
+    {
+      "date": "2026-12-29",
+      "title": "Proxies",
+      "year": "2026",
+      "rating": 4,
+      "rewatch": false,
+      "liked": false,
+      "url": "https://letterboxd.com/kunal_unsolved/film/proxies-2026/",
+      "reviewed": true,
+      "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/proxies-2026/",
+      "filmUid": "film:1491285",
+      "lid": "10zvQ",
+      "slug": "proxies-2026"
+    },
     {
       "date": "2026-12-27",
       "title": "Kuttey",
@@ -23515,33 +23549,33 @@
     "2026": {
       "scope": "year",
       "films": null,
-      "entries": 291,
-      "distinctFilms": 280,
+      "entries": 292,
+      "distinctFilms": 281,
       "firstEntry": "2026-01-03",
-      "lastEntry": "2026-12-27",
-      "spanDays": 359,
-      "daysActive": 210,
+      "lastEntry": "2026-12-29",
+      "spanDays": 361,
+      "daysActive": 211,
       "multiFilmDays": 67,
       "rewatches": 27,
       "liked": 0,
-      "rated": 290,
+      "rated": 291,
       "releaseBreakdown": {
-        "sameYear": 70,
+        "sameYear": 71,
         "older": 221,
         "other": 0
       },
       "watchBreakdown": {
-        "firstWatches": 264,
+        "firstWatches": 265,
         "rewatches": 27
       },
       "reviewBreakdown": {
-        "reviewed": 237,
+        "reviewed": 238,
         "notReviewed": 54
       },
       "averageRating": 3.1,
       "perDay": 0.81,
       "perWeek": 5.7,
-      "perMonth": 24.7,
+      "perMonth": 24.6,
       "streak": {
         "length": 21,
         "startDate": "2026-01-20",
@@ -23560,14 +23594,14 @@
       "perYear": [
         {
           "year": 2026,
-          "films": 291,
-          "days": 210
+          "films": 292,
+          "days": 211
         }
       ],
       "perWeekday": [
         49,
         33,
-        34,
+        35,
         33,
         51,
         45,
@@ -23585,7 +23619,7 @@
         28,
         24,
         23,
-        17
+        18
       ],
       "monthSeries": [
         {
@@ -23634,7 +23668,7 @@
         },
         {
           "month": "2026-12",
-          "count": 17
+          "count": 18
         }
       ],
       "weekSeries": [
@@ -23954,7 +23988,7 @@
           "week": 53,
           "start": "2026-12-28",
           "end": "2027-01-03",
-          "count": 0
+          "count": 1
         }
       ],
       "ratings": [
@@ -23988,7 +24022,7 @@
         },
         {
           "rating": 4,
-          "count": 62
+          "count": 63
         },
         {
           "rating": 4.5,
@@ -24027,7 +24061,7 @@
         {
           "decade": 2020,
           "label": "2020s",
-          "count": 186,
+          "count": 187,
           "averageRating": 3
         }
       ],
@@ -24230,46 +24264,46 @@
           "slug": "the-family-plan-2"
         },
         {
-          "n": 291,
+          "n": 292,
           "kind": "latest",
-          "date": "2026-12-27",
-          "title": "Another Earth",
-          "year": "2011",
-          "rating": 3.5,
-          "url": "https://letterboxd.com/kunal_unsolved/film/another-earth/",
+          "date": "2026-12-29",
+          "title": "Proxies",
+          "year": "2026",
+          "rating": 4,
+          "url": "https://letterboxd.com/kunal_unsolved/film/proxies-2026/",
           "reviewed": true,
-          "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/another-earth/",
-          "filmUid": "film:10711",
-          "lid": "rRA",
-          "slug": "another-earth"
+          "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/proxies-2026/",
+          "filmUid": "film:1491285",
+          "lid": "10zvQ",
+          "slug": "proxies-2026"
         }
       ]
     }
   },
   "allTime": {
     "scope": "all",
-    "films": 420,
-    "entries": 313,
-    "distinctFilms": 300,
+    "films": 421,
+    "entries": 314,
+    "distinctFilms": 301,
     "firstEntry": "2025-11-07",
-    "lastEntry": "2026-12-27",
-    "spanDays": 416,
-    "daysActive": 230,
+    "lastEntry": "2026-12-29",
+    "spanDays": 418,
+    "daysActive": 231,
     "multiFilmDays": 69,
     "rewatches": 28,
     "liked": 0,
-    "rated": 312,
+    "rated": 313,
     "releaseBreakdown": {
-      "sameYear": 74,
+      "sameYear": 75,
       "older": 239,
       "other": 0
     },
     "watchBreakdown": {
-      "firstWatches": 285,
+      "firstWatches": 286,
       "rewatches": 28
     },
     "reviewBreakdown": {
-      "reviewed": 249,
+      "reviewed": 250,
       "notReviewed": 64
     },
     "averageRating": 3.1,
@@ -24299,14 +24333,14 @@
       },
       {
         "year": 2026,
-        "films": 291,
-        "days": 210
+        "films": 292,
+        "days": 211
       }
     ],
     "perWeekday": [
       53,
       37,
-      34,
+      35,
       36,
       54,
       49,
@@ -24324,7 +24358,7 @@
       28,
       24,
       29,
-      33
+      34
     ],
     "monthSeries": [
       {
@@ -24381,7 +24415,7 @@
       },
       {
         "month": "2026-12",
-        "count": 17
+        "count": 18
       }
     ],
     "weekSeries": [],
@@ -24416,7 +24450,7 @@
       },
       {
         "rating": 4,
-        "count": 71
+        "count": 72
       },
       {
         "rating": 4.5,
@@ -24455,7 +24489,7 @@
       {
         "decade": 2020,
         "label": "2020s",
-        "count": 200,
+        "count": 201,
         "averageRating": 3
       }
     ],
@@ -24650,18 +24684,18 @@
         "slug": "clayface"
       },
       {
-        "n": 313,
+        "n": 314,
         "kind": "latest",
-        "date": "2026-12-27",
-        "title": "Another Earth",
-        "year": "2011",
-        "rating": 3.5,
-        "url": "https://letterboxd.com/kunal_unsolved/film/another-earth/",
+        "date": "2026-12-29",
+        "title": "Proxies",
+        "year": "2026",
+        "rating": 4,
+        "url": "https://letterboxd.com/kunal_unsolved/film/proxies-2026/",
         "reviewed": true,
-        "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/another-earth/",
-        "filmUid": "film:10711",
-        "lid": "rRA",
-        "slug": "another-earth"
+        "reviewUrl": "https://letterboxd.com/kunal_unsolved/film/proxies-2026/",
+        "filmUid": "film:1491285",
+        "lid": "10zvQ",
+        "slug": "proxies-2026"
       }
     ]
   }

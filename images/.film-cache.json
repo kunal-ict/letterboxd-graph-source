@@ -528,6 +528,12 @@
       "runtime": 92,
       "averageRating": 3.48,
       "fetchedAt": "2026-12-28T05:14:13.424Z"
+    },
+    "https://letterboxd.com/film/proxies-2026/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/4/9/1/2/8/5/1491285-proxies-2026-0-600-0-900-crop.jpg?v=1fc91b59b1",
+      "runtime": 126,
+      "averageRating": 3.66,
+      "fetchedAt": "2026-12-30T05:26:15.130Z"
     }
   }
 }
